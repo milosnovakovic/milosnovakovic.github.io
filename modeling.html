@@ -1,265 +1,258 @@
 <!DOCTYPE html>
-<html lang="en">
-
+<html lang="en" data-theme="dark">
 <head>
 	<meta charset="UTF-8">
-	<meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
 	<meta name="viewport" content="width=device-width, initial-scale=1">
-	<title>3D Modeling — Miloš Novaković Portfolio</title>
+	<title>3D modeling | Miloš Novaković</title>
+	<meta name="description" content="High- and low-poly models, from game assets to historical reconstructions of Nikola Tesla’s patents and laboratories made for the Nikola Tesla Museum in Belgrade.">
+	<link rel="canonical" href="https://milosnovakovic.github.io/modeling.html">
+	<meta property="og:type" content="website">
+	<meta property="og:title" content="3D modeling | Miloš Novaković">
+	<meta property="og:description" content="High- and low-poly models, from game assets to historical reconstructions of Nikola Tesla’s patents and laboratories made for the Nikola Tesla Museum in Belgrade.">
+	<meta property="og:image" content="https://milosnovakovic.github.io/images/preview.jpg">
+	<meta property="og:url" content="https://milosnovakovic.github.io/modeling.html">
+	<meta name="twitter:card" content="summary_large_image">
+	<meta name="theme-color" content="#17181c">
 	<link rel="icon" href="favicon.png" type="image/png">
-	<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-	<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/fancyapps/fancybox@3.5.7/dist/jquery.fancybox.min.css" />
-	<link href="./css/font-awesome/all.min.css" rel="stylesheet">
+	<script>try{var t=localStorage.getItem('theme');if(t)document.documentElement.setAttribute('data-theme',t)}catch(e){}</script>
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,500..800&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
 	<link rel="stylesheet" href="./css/tailwind.css">
-	<link rel="stylesheet" href="./css/style.css" type="text/css">
 </head>
-
-<body class="font-sans text-gray-700 antialiased min-h-screen">
-	<header class="fixed top-0 left-0 right-0 z-50 bg-white/80 backdrop-blur-md border-b border-emerald-100 shadow-sm">
-		<nav class="container mx-auto px-4 py-4 flex items-center justify-between max-w-6xl">
-			<a href="./index.html" class="text-xl font-bold name-gradient">Miloš Novaković</a>
-			<div class="hidden md:flex items-center gap-8">
-				<a href="./index.html#home" class="nav-link">Home</a>
-				<a href="./index.html#about" class="nav-link">About Me</a>
-				<a href="./index.html#skills" class="nav-link">Skills</a>
+<body>
+	<a href="#main" class="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[60] focus:rounded-full focus:bg-accent focus:px-4 focus:py-2 focus:text-on-accent">Skip to content</a>
+	<header class="sticky top-0 z-50 border-b border-line/70 bg-bg/80 backdrop-blur-md">
+		<nav class="wrap flex h-16 items-center justify-between gap-6" aria-label="Main">
+			<a href="./index.html" class="font-display text-lg font-bold tracking-tight">Miloš Novaković</a>
+			<div class="flex items-center gap-1 sm:gap-2">
+				<div class="mr-4 hidden items-center gap-7 md:flex" >
+				<a href="./index.html#work" class="nav-link">Work</a>
 				<a href="./index.html#experience" class="nav-link">Experience</a>
-				<a href="./index.html#education" class="nav-link">Education</a>
+				<a href="./index.html#about" class="nav-link">About</a>
 				<a href="./index.html#contact" class="nav-link">Contact</a>
+				</div>
+				<button type="button" class="grid h-10 w-10 place-items-center rounded-full text-muted hover:text-ink [&_svg]:h-5 [&_svg]:w-5" data-theme-toggle aria-label="Switch to light theme">
+					<svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M4.6 4.6l1.4 1.4M18 18l1.4 1.4M2.5 12h2M19.5 12h2M4.6 19.4L6 18M18 6l1.4-1.4"/></svg><svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg>
+				</button>
+				<button type="button" class="grid h-10 w-10 place-items-center rounded-full text-muted hover:text-ink md:hidden [&_svg]:h-6 [&_svg]:w-6" data-menu-button aria-expanded="false" aria-controls="mobile-menu" aria-label="Menu">
+					<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+				</button>
 			</div>
-			<button id="menu-btn" class="md:hidden w-10 h-10 flex flex-col justify-center items-center gap-1.5 text-emerald-600" aria-label="Menu">
-				<span class="block w-6 h-0.5 bg-current rounded"></span>
-				<span class="block w-6 h-0.5 bg-current rounded"></span>
-				<span class="block w-6 h-0.5 bg-current rounded"></span>
-			</button>
 		</nav>
-		<div class="mobile-menu hidden md:hidden">
-			<a href="./index.html#home" class="block py-3 px-4 border-b border-gray-100 hover:bg-emerald-50">Home</a>
-			<a href="./index.html#about" class="block py-3 px-4 border-b border-gray-100 hover:bg-emerald-50">About Me</a>
-			<a href="./index.html#skills" class="block py-3 px-4 border-b border-gray-100 hover:bg-emerald-50">Skills</a>
-			<a href="./index.html#experience" class="block py-3 px-4 border-b border-gray-100 hover:bg-emerald-50">Experience</a>
-			<a href="./index.html#education" class="block py-3 px-4 border-b border-gray-100 hover:bg-emerald-50">Education</a>
-			<a href="./index.html#contact" class="block py-3 px-4 hover:bg-emerald-50">Contact</a>
+		<div id="mobile-menu" class="wrap pb-3 md:hidden" hidden>
+			<a href="./index.html#work" class="block border-t border-line py-3 text-lg">Work</a>
+			<a href="./index.html#experience" class="block border-t border-line py-3 text-lg">Experience</a>
+			<a href="./index.html#about" class="block border-t border-line py-3 text-lg">About</a>
+			<a href="./index.html#contact" class="block border-t border-line py-3 text-lg">Contact</a>
 		</div>
 	</header>
 
-	<main class="pt-20">
-		<div class="section-bg">
-		<section class="py-16 px-4">
-			<div class="container mx-auto max-w-4xl">
-				<div class="glass-card p-8 flex flex-col md:flex-row items-center gap-8">
-					<div class="flex-shrink-0 w-32 md:w-40">
-						<img src="./images/gallery/De Dion Bouton 8 HP/8.jpg" alt="3D Modeling" class="w-full rounded-lg border-2 border-emerald-200 object-cover aspect-square">
-					</div>
-					<div class="flex-1 text-center md:text-left">
-						<h1 class="text-3xl font-bold name-gradient mb-2">3D Modeling</h1>
-						<p class="text-emerald-700 font-semibold mb-4">Used Tools</p>
-						<ul class="feature-list text-gray-700 text-sm space-y-1">
-							<li>Autodesk Maya</li>
-							<li>Photoshop</li>
-							<li>UVLayout</li>
-							<li>Substance Painter</li>
-						</ul>
-					</div>
+	<main id="main">
+		<section class="wrap pb-12 pt-10 sm:pt-14">
+			<a href="./index.html#work" class="inline-flex items-center gap-1.5 text-sm text-muted hover:text-ink [&_svg]:h-4 [&_svg]:w-4"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>All work</a>
+			<div class="mt-8 flex flex-col gap-6 sm:flex-row sm:items-start">
+				
+				<div class="max-w-2xl">
+					<h1 class="h-section" style="font-size:clamp(2.4rem,5vw,3.75rem)">3D modeling</h1>
+					
+					<p class="mt-5 text-lg leading-relaxed">High- and low-poly models, from game assets to historical reconstructions of Nikola Tesla’s patents and laboratories made for the Nikola Tesla Museum in Belgrade.</p>
+					<p class="mt-4 text-sm text-muted">Built with Autodesk Maya, Photoshop, UVLayout, Substance Painter</p>
+					
 				</div>
 			</div>
 		</section>
 
-		<section class="py-16 px-4">
-			<div class="container mx-auto max-w-6xl">
-				<h2 class="section-title">Galleries</h2>
+		<section class="wrap" id="space-racer-galaxy-racing" aria-labelledby="space-racer-galaxy-racing-h"><div class="border-t border-line py-10">
+			<h2 id="space-racer-galaxy-racing-h" class="text-2xl font-bold tracking-tight">Space Racer – Galaxy Racing</h2>
 
-				<div class="glass-card p-6 mb-8">
-					<h3 class="text-xl font-bold text-emerald-800 mb-4">Space Racer – Galaxy Racing</h3>
-					<div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 gap-4">
-						<a href="./images/gallery/SpaceRacer/render_1.png" data-fancybox="spaceracer" class="block rounded-lg overflow-hidden border border-emerald-100 hover:border-emerald-300"><img src="./images/thumbnails/SpaceRacer/render_1.png" alt="" class="w-full h-40 object-cover"></a>
-						<a href="./images/gallery/SpaceRacer/render_2.png" data-fancybox="spaceracer" class="block rounded-lg overflow-hidden border border-emerald-100 hover:border-emerald-300"><img src="./images/thumbnails/SpaceRacer/render_2.png" alt="" class="w-full h-40 object-cover"></a>
-						<a href="./images/gallery/SpaceRacer/render_3.png" data-fancybox="spaceracer" class="block rounded-lg overflow-hidden border border-emerald-100 hover:border-emerald-300"><img src="./images/thumbnails/SpaceRacer/render_3.png" alt="" class="w-full h-40 object-cover"></a>
-						<a href="./images/gallery/SpaceRacer/render_4.png" data-fancybox="spaceracer" class="block rounded-lg overflow-hidden border border-emerald-100 hover:border-emerald-300"><img src="./images/thumbnails/SpaceRacer/render_4.png" alt="" class="w-full h-40 object-cover"></a>
-						<a href="./images/gallery/SpaceRacer/1.png" data-fancybox="spaceracer" class="block rounded-lg overflow-hidden border border-emerald-100 hover:border-emerald-300"><img src="./images/thumbnails/SpaceRacer/1.png" alt="" class="w-full h-40 object-cover"></a>
-						<a href="./images/gallery/SpaceRacer/2.png" data-fancybox="spaceracer" class="block rounded-lg overflow-hidden border border-emerald-100 hover:border-emerald-300"><img src="./images/thumbnails/SpaceRacer/2.png" alt="" class="w-full h-40 object-cover"></a>
-						<a href="./images/gallery/SpaceRacer/map_2.png" data-fancybox="spaceracer" class="block rounded-lg overflow-hidden border border-emerald-100 hover:border-emerald-300"><img src="./images/thumbnails/SpaceRacer/map_2.png" alt="" class="w-full h-40 object-cover"></a>
-						<a href="./images/gallery/SpaceRacer/map_3.png" data-fancybox="spaceracer" class="block rounded-lg overflow-hidden border border-emerald-100 hover:border-emerald-300"><img src="./images/thumbnails/SpaceRacer/map_3.png" alt="" class="w-full h-40 object-cover"></a>
-						<a href="./images/gallery/SpaceRacer/map_4.png" data-fancybox="spaceracer" class="block rounded-lg overflow-hidden border border-emerald-100 hover:border-emerald-300"><img src="./images/thumbnails/SpaceRacer/map_4.png" alt="" class="w-full h-40 object-cover"></a>
-						<a href="./images/gallery/SpaceRacer/map_5.png" data-fancybox="spaceracer" class="block rounded-lg overflow-hidden border border-emerald-100 hover:border-emerald-300"><img src="./images/thumbnails/SpaceRacer/map_5.png" alt="" class="w-full h-40 object-cover"></a>
-						<a href="./images/gallery/SpaceRacer/map_6.png" data-fancybox="spaceracer" class="block rounded-lg overflow-hidden border border-emerald-100 hover:border-emerald-300"><img src="./images/thumbnails/SpaceRacer/map_6.png" alt="" class="w-full h-40 object-cover"></a>
-						<a href="./images/gallery/SpaceRacer/map_7.png" data-fancybox="spaceracer" class="block rounded-lg overflow-hidden border border-emerald-100 hover:border-emerald-300"><img src="./images/thumbnails/SpaceRacer/map_7.png" alt="" class="w-full h-40 object-cover"></a>
-					</div>
-				</div>
-
-				<div class="glass-card p-6 mb-8">
-					<h3 class="text-xl font-bold text-emerald-800 mb-4">Long Island Laboratory basement</h3>
-					<div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-4">
-						<a href="./images/gallery/LongIslandBasement/1.PNG" data-fancybox="longisland" class="block rounded-lg overflow-hidden border border-emerald-100 hover:border-emerald-300"><img src="./images/thumbnails/LongIslandBasement/1.PNG" alt="" class="w-full h-40 object-cover"></a>
-						<a href="./images/gallery/LongIslandBasement/2.PNG" data-fancybox="longisland" class="block rounded-lg overflow-hidden border border-emerald-100 hover:border-emerald-300"><img src="./images/thumbnails/LongIslandBasement/2.PNG" alt="" class="w-full h-40 object-cover"></a>
-						<a href="./images/gallery/LongIslandBasement/3.PNG" data-fancybox="longisland" class="block rounded-lg overflow-hidden border border-emerald-100 hover:border-emerald-300"><img src="./images/thumbnails/LongIslandBasement/3.PNG" alt="" class="w-full h-40 object-cover"></a>
-						<a href="./images/gallery/LongIslandBasement/4.PNG" data-fancybox="longisland" class="block rounded-lg overflow-hidden border border-emerald-100 hover:border-emerald-300"><img src="./images/thumbnails/LongIslandBasement/4.PNG" alt="" class="w-full h-40 object-cover"></a>
-					</div>
-				</div>
-
-				<div class="glass-card p-6 mb-8">
-					<h3 class="text-xl font-bold text-emerald-800 mb-4">Trafo station</h3>
-					<div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-4">
-						<a href="./images/gallery/Trafo/1.PNG" data-fancybox="trafo" class="block rounded-lg overflow-hidden border border-emerald-100 hover:border-emerald-300"><img src="./images/thumbnails/Trafo/1.PNG" alt="" class="w-full h-40 object-cover"></a>
-						<a href="./images/gallery/Trafo/2.PNG" data-fancybox="trafo" class="block rounded-lg overflow-hidden border border-emerald-100 hover:border-emerald-300"><img src="./images/thumbnails/Trafo/2.PNG" alt="" class="w-full h-40 object-cover"></a>
-						<a href="./images/gallery/Trafo/3.PNG" data-fancybox="trafo" class="block rounded-lg overflow-hidden border border-emerald-100 hover:border-emerald-300"><img src="./images/thumbnails/Trafo/3.PNG" alt="" class="w-full h-40 object-cover"></a>
-						<a href="./images/gallery/Trafo/4.PNG" data-fancybox="trafo" class="block rounded-lg overflow-hidden border border-emerald-100 hover:border-emerald-300"><img src="./images/thumbnails/Trafo/4.PNG" alt="" class="w-full h-40 object-cover"></a>
-					</div>
-				</div>
-
-				<div class="glass-card p-6 mb-8">
-					<h3 class="text-xl font-bold text-emerald-800 mb-4">De Dion Bouton 8 HP</h3>
-					<div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 gap-4">
-						<a href="./images/gallery/De Dion Bouton 8 HP/1.jpg" data-fancybox="dedion" class="block rounded-lg overflow-hidden border border-emerald-100 hover:border-emerald-300"><img src="./images/thumbnails/De Dion Bouton 8 HP/1.jpg" alt="" class="w-full h-40 object-cover"></a>
-						<a href="./images/gallery/De Dion Bouton 8 HP/2.jpg" data-fancybox="dedion" class="block rounded-lg overflow-hidden border border-emerald-100 hover:border-emerald-300"><img src="./images/thumbnails/De Dion Bouton 8 HP/2.jpg" alt="" class="w-full h-40 object-cover"></a>
-						<a href="./images/gallery/De Dion Bouton 8 HP/3.jpg" data-fancybox="dedion" class="block rounded-lg overflow-hidden border border-emerald-100 hover:border-emerald-300"><img src="./images/thumbnails/De Dion Bouton 8 HP/3.jpg" alt="" class="w-full h-40 object-cover"></a>
-						<a href="./images/gallery/De Dion Bouton 8 HP/4.jpg" data-fancybox="dedion" class="block rounded-lg overflow-hidden border border-emerald-100 hover:border-emerald-300"><img src="./images/thumbnails/De Dion Bouton 8 HP/4.jpg" alt="" class="w-full h-40 object-cover"></a>
-						<a href="./images/gallery/De Dion Bouton 8 HP/5.jpg" data-fancybox="dedion" class="block rounded-lg overflow-hidden border border-emerald-100 hover:border-emerald-300"><img src="./images/thumbnails/De Dion Bouton 8 HP/5.jpg" alt="" class="w-full h-40 object-cover"></a>
-						<a href="./images/gallery/De Dion Bouton 8 HP/6.jpg" data-fancybox="dedion" class="block rounded-lg overflow-hidden border border-emerald-100 hover:border-emerald-300"><img src="./images/thumbnails/De Dion Bouton 8 HP/6.jpg" alt="" class="w-full h-40 object-cover"></a>
-						<a href="./images/gallery/De Dion Bouton 8 HP/7.jpg" data-fancybox="dedion" class="block rounded-lg overflow-hidden border border-emerald-100 hover:border-emerald-300"><img src="./images/thumbnails/De Dion Bouton 8 HP/7.jpg" alt="" class="w-full h-40 object-cover"></a>
-						<a href="./images/gallery/De Dion Bouton 8 HP/8.jpg" data-fancybox="dedion" class="block rounded-lg overflow-hidden border border-emerald-100 hover:border-emerald-300"><img src="./images/thumbnails/De Dion Bouton 8 HP/8.jpg" alt="" class="w-full h-40 object-cover"></a>
-						<a href="./images/gallery/De Dion Bouton 8 HP/9.jpg" data-fancybox="dedion" class="block rounded-lg overflow-hidden border border-emerald-100 hover:border-emerald-300"><img src="./images/thumbnails/De Dion Bouton 8 HP/9.jpg" alt="" class="w-full h-40 object-cover"></a>
-						<a href="./images/gallery/De Dion Bouton 8 HP/10.jpg" data-fancybox="dedion" class="block rounded-lg overflow-hidden border border-emerald-100 hover:border-emerald-300"><img src="./images/thumbnails/De Dion Bouton 8 HP/10.jpg" alt="" class="w-full h-40 object-cover"></a>
-						<a href="./images/gallery/De Dion Bouton 8 HP/11.jpg" data-fancybox="dedion" class="block rounded-lg overflow-hidden border border-emerald-100 hover:border-emerald-300"><img src="./images/thumbnails/De Dion Bouton 8 HP/11.jpg" alt="" class="w-full h-40 object-cover"></a>
-						<a href="./images/gallery/De Dion Bouton 8 HP/12.jpg" data-fancybox="dedion" class="block rounded-lg overflow-hidden border border-emerald-100 hover:border-emerald-300"><img src="./images/thumbnails/De Dion Bouton 8 HP/12.jpg" alt="" class="w-full h-40 object-cover"></a>
-						<a href="./images/gallery/De Dion Bouton 8 HP/13.jpg" data-fancybox="dedion" class="block rounded-lg overflow-hidden border border-emerald-100 hover:border-emerald-300"><img src="./images/thumbnails/De Dion Bouton 8 HP/13.jpg" alt="" class="w-full h-40 object-cover"></a>
-					</div>
-				</div>
-
-				<div class="glass-card p-6 mb-8">
-					<h3 class="text-xl font-bold text-emerald-800 mb-4">Hotel orient</h3>
-					<div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-4">
-						<a href="./images/gallery/Hotel orient/1.jpg" data-fancybox="hotel" class="block rounded-lg overflow-hidden border border-emerald-100 hover:border-emerald-300"><img src="./images/thumbnails/Hotel orient/1.jpg" alt="" class="w-full h-40 object-cover"></a>
-						<a href="./images/gallery/Hotel orient/2.jpg" data-fancybox="hotel" class="block rounded-lg overflow-hidden border border-emerald-100 hover:border-emerald-300"><img src="./images/thumbnails/Hotel orient/2.jpg" alt="" class="w-full h-40 object-cover"></a>
-						<a href="./images/gallery/Hotel orient/3.jpg" data-fancybox="hotel" class="block rounded-lg overflow-hidden border border-emerald-100 hover:border-emerald-300"><img src="./images/thumbnails/Hotel orient/3.jpg" alt="" class="w-full h-40 object-cover"></a>
-						<a href="./images/gallery/Hotel orient/4.jpg" data-fancybox="hotel" class="block rounded-lg overflow-hidden border border-emerald-100 hover:border-emerald-300"><img src="./images/thumbnails/Hotel orient/4.jpg" alt="" class="w-full h-40 object-cover"></a>
-						<a href="./images/gallery/Hotel orient/5.jpg" data-fancybox="hotel" class="block rounded-lg overflow-hidden border border-emerald-100 hover:border-emerald-300"><img src="./images/thumbnails/Hotel orient/5.jpg" alt="" class="w-full h-40 object-cover"></a>
-						<a href="./images/gallery/Hotel orient/6.jpg" data-fancybox="hotel" class="block rounded-lg overflow-hidden border border-emerald-100 hover:border-emerald-300"><img src="./images/thumbnails/Hotel orient/6.jpg" alt="" class="w-full h-40 object-cover"></a>
-						<a href="./images/gallery/Hotel orient/7.jpg" data-fancybox="hotel" class="block rounded-lg overflow-hidden border border-emerald-100 hover:border-emerald-300"><img src="./images/thumbnails/Hotel orient/7.jpg" alt="" class="w-full h-40 object-cover"></a>
-						<a href="./images/gallery/Hotel orient/8.jpg" data-fancybox="hotel" class="block rounded-lg overflow-hidden border border-emerald-100 hover:border-emerald-300"><img src="./images/thumbnails/Hotel orient/8.jpg" alt="" class="w-full h-40 object-cover"></a>
-					</div>
-				</div>
-
-				<div class="glass-card p-6 mb-8">
-					<h3 class="text-xl font-bold text-emerald-800 mb-4">Nikola Tesla</h3>
-					<div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 gap-4">
-						<a href="./images/gallery/Tesla/1.jpg" data-fancybox="tesla" class="block rounded-lg overflow-hidden border border-emerald-100 hover:border-emerald-300"><img src="./images/thumbnails/Tesla/1.jpg" alt="" class="w-full h-40 object-cover"></a>
-						<a href="./images/gallery/Tesla/2.jpg" data-fancybox="tesla" class="block rounded-lg overflow-hidden border border-emerald-100 hover:border-emerald-300"><img src="./images/thumbnails/Tesla/2.jpg" alt="" class="w-full h-40 object-cover"></a>
-						<a href="./images/gallery/Tesla/3.jpg" data-fancybox="tesla" class="block rounded-lg overflow-hidden border border-emerald-100 hover:border-emerald-300"><img src="./images/thumbnails/Tesla/3.jpg" alt="" class="w-full h-40 object-cover"></a>
-						<a href="./images/gallery/Tesla/4.jpg" data-fancybox="tesla" class="block rounded-lg overflow-hidden border border-emerald-100 hover:border-emerald-300"><img src="./images/thumbnails/Tesla/4.jpg" alt="" class="w-full h-40 object-cover"></a>
-						<a href="./images/gallery/Tesla/5.jpg" data-fancybox="tesla" class="block rounded-lg overflow-hidden border border-emerald-100 hover:border-emerald-300"><img src="./images/thumbnails/Tesla/5.jpg" alt="" class="w-full h-40 object-cover"></a>
-						<a href="./images/gallery/Tesla/6.jpg" data-fancybox="tesla" class="block rounded-lg overflow-hidden border border-emerald-100 hover:border-emerald-300"><img src="./images/thumbnails/Tesla/6.jpg" alt="" class="w-full h-40 object-cover"></a>
-						<a href="./images/gallery/Tesla/7.jpg" data-fancybox="tesla" class="block rounded-lg overflow-hidden border border-emerald-100 hover:border-emerald-300"><img src="./images/thumbnails/Tesla/7.jpg" alt="" class="w-full h-40 object-cover"></a>
-						<a href="./images/gallery/Tesla/8.jpg" data-fancybox="tesla" class="block rounded-lg overflow-hidden border border-emerald-100 hover:border-emerald-300"><img src="./images/thumbnails/Tesla/8.jpg" alt="" class="w-full h-40 object-cover"></a>
-						<a href="./images/gallery/Tesla/9.jpg" data-fancybox="tesla" class="block rounded-lg overflow-hidden border border-emerald-100 hover:border-emerald-300"><img src="./images/thumbnails/Tesla/9.jpg" alt="" class="w-full h-40 object-cover"></a>
-						<a href="./images/gallery/Tesla/10.jpg" data-fancybox="tesla" class="block rounded-lg overflow-hidden border border-emerald-100 hover:border-emerald-300"><img src="./images/thumbnails/Tesla/10.jpg" alt="" class="w-full h-40 object-cover"></a>
-						<a href="./images/gallery/Tesla/11.jpg" data-fancybox="tesla" class="block rounded-lg overflow-hidden border border-emerald-100 hover:border-emerald-300"><img src="./images/thumbnails/Tesla/11.jpg" alt="" class="w-full h-40 object-cover"></a>
-						<a href="./images/gallery/Tesla/12.jpg" data-fancybox="tesla" class="block rounded-lg overflow-hidden border border-emerald-100 hover:border-emerald-300"><img src="./images/thumbnails/Tesla/12.jpg" alt="" class="w-full h-40 object-cover"></a>
-						<a href="./images/gallery/Tesla/13.jpg" data-fancybox="tesla" class="block rounded-lg overflow-hidden border border-emerald-100 hover:border-emerald-300"><img src="./images/thumbnails/Tesla/13.jpg" alt="" class="w-full h-40 object-cover"></a>
-					</div>
-				</div>
-
-				<div class="glass-card p-6 mb-8">
-					<h3 class="text-xl font-bold text-emerald-800 mb-4">Monster truck</h3>
-					<div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-4">
-						<a href="./images/gallery/Monster truck/1.jpg" data-fancybox="monster" class="block rounded-lg overflow-hidden border border-emerald-100 hover:border-emerald-300"><img src="./images/thumbnails/Monster truck/1.jpg" alt="" class="w-full h-40 object-cover"></a>
-						<a href="./images/gallery/Monster truck/2.jpg" data-fancybox="monster" class="block rounded-lg overflow-hidden border border-emerald-100 hover:border-emerald-300"><img src="./images/thumbnails/Monster truck/2.jpg" alt="" class="w-full h-40 object-cover"></a>
-						<a href="./images/gallery/Monster truck/3.jpg" data-fancybox="monster" class="block rounded-lg overflow-hidden border border-emerald-100 hover:border-emerald-300"><img src="./images/thumbnails/Monster truck/3.jpg" alt="" class="w-full h-40 object-cover"></a>
-						<a href="./images/gallery/Monster truck/4.jpg" data-fancybox="monster" class="block rounded-lg overflow-hidden border border-emerald-100 hover:border-emerald-300"><img src="./images/thumbnails/Monster truck/4.jpg" alt="" class="w-full h-40 object-cover"></a>
-						<a href="./images/gallery/Monster truck/5.jpg" data-fancybox="monster" class="block rounded-lg overflow-hidden border border-emerald-100 hover:border-emerald-300"><img src="./images/thumbnails/Monster truck/5.jpg" alt="" class="w-full h-40 object-cover"></a>
-						<a href="./images/gallery/Monster truck/6.jpg" data-fancybox="monster" class="block rounded-lg overflow-hidden border border-emerald-100 hover:border-emerald-300"><img src="./images/thumbnails/Monster truck/6.jpg" alt="" class="w-full h-40 object-cover"></a>
-						<a href="./images/gallery/Monster truck/7.jpg" data-fancybox="monster" class="block rounded-lg overflow-hidden border border-emerald-100 hover:border-emerald-300"><img src="./images/thumbnails/Monster truck/7.jpg" alt="" class="w-full h-40 object-cover"></a>
-						<a href="./images/gallery/Monster truck/8.jpg" data-fancybox="monster" class="block rounded-lg overflow-hidden border border-emerald-100 hover:border-emerald-300"><img src="./images/thumbnails/Monster truck/8.jpg" alt="" class="w-full h-40 object-cover"></a>
-					</div>
-				</div>
-
-				<div class="glass-card p-6 mb-8">
-					<h3 class="text-xl font-bold text-emerald-800 mb-4">Dodge Charger</h3>
-					<div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-4">
-						<a href="./images/gallery/Dodge Charger/1.jpg" data-fancybox="dodge" class="block rounded-lg overflow-hidden border border-emerald-100 hover:border-emerald-300"><img src="./images/thumbnails/Dodge Charger/1.jpg" alt="" class="w-full h-40 object-cover"></a>
-						<a href="./images/gallery/Dodge Charger/2.jpg" data-fancybox="dodge" class="block rounded-lg overflow-hidden border border-emerald-100 hover:border-emerald-300"><img src="./images/thumbnails/Dodge Charger/2.jpg" alt="" class="w-full h-40 object-cover"></a>
-						<a href="./images/gallery/Dodge Charger/3.jpg" data-fancybox="dodge" class="block rounded-lg overflow-hidden border border-emerald-100 hover:border-emerald-300"><img src="./images/thumbnails/Dodge Charger/3.jpg" alt="" class="w-full h-40 object-cover"></a>
-						<a href="./images/gallery/Dodge Charger/4.jpg" data-fancybox="dodge" class="block rounded-lg overflow-hidden border border-emerald-100 hover:border-emerald-300"><img src="./images/thumbnails/Dodge Charger/4.jpg" alt="" class="w-full h-40 object-cover"></a>
-						<a href="./images/gallery/Dodge Charger/5.jpg" data-fancybox="dodge" class="block rounded-lg overflow-hidden border border-emerald-100 hover:border-emerald-300"><img src="./images/thumbnails/Dodge Charger/5.jpg" alt="" class="w-full h-40 object-cover"></a>
-						<a href="./images/gallery/Dodge Charger/6.jpg" data-fancybox="dodge" class="block rounded-lg overflow-hidden border border-emerald-100 hover:border-emerald-300"><img src="./images/thumbnails/Dodge Charger/6.jpg" alt="" class="w-full h-40 object-cover"></a>
-					</div>
-				</div>
-
-				<div class="glass-card p-6 mb-8">
-					<h3 class="text-xl font-bold text-emerald-800 mb-4">Bugatti Veyron</h3>
-					<div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-4">
-						<a href="./images/gallery/Bugatti Veyron/1.jpg" data-fancybox="bugatti" class="block rounded-lg overflow-hidden border border-emerald-100 hover:border-emerald-300"><img src="./images/thumbnails/Bugatti Veyron/1.jpg" alt="" class="w-full h-40 object-cover"></a>
-						<a href="./images/gallery/Bugatti Veyron/2.jpg" data-fancybox="bugatti" class="block rounded-lg overflow-hidden border border-emerald-100 hover:border-emerald-300"><img src="./images/thumbnails/Bugatti Veyron/2.jpg" alt="" class="w-full h-40 object-cover"></a>
-						<a href="./images/gallery/Bugatti Veyron/3.jpg" data-fancybox="bugatti" class="block rounded-lg overflow-hidden border border-emerald-100 hover:border-emerald-300"><img src="./images/thumbnails/Bugatti Veyron/3.jpg" alt="" class="w-full h-40 object-cover"></a>
-						<a href="./images/gallery/Bugatti Veyron/4.jpg" data-fancybox="bugatti" class="block rounded-lg overflow-hidden border border-emerald-100 hover:border-emerald-300"><img src="./images/thumbnails/Bugatti Veyron/4.jpg" alt="" class="w-full h-40 object-cover"></a>
-						<a href="./images/gallery/Bugatti Veyron/5.jpg" data-fancybox="bugatti" class="block rounded-lg overflow-hidden border border-emerald-100 hover:border-emerald-300"><img src="./images/thumbnails/Bugatti Veyron/5.jpg" alt="" class="w-full h-40 object-cover"></a>
-						<a href="./images/gallery/Bugatti Veyron/6.jpg" data-fancybox="bugatti" class="block rounded-lg overflow-hidden border border-emerald-100 hover:border-emerald-300"><img src="./images/thumbnails/Bugatti Veyron/6.jpg" alt="" class="w-full h-40 object-cover"></a>
-					</div>
-				</div>
-
-				<div class="glass-card p-6 mb-8">
-					<h3 class="text-xl font-bold text-emerald-800 mb-4">Genius remote</h3>
-					<div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-5 gap-4">
-						<a href="./images/gallery/Genius remote/1.jpg" data-fancybox="genius" class="block rounded-lg overflow-hidden border border-emerald-100 hover:border-emerald-300"><img src="./images/thumbnails/Genius remote/1.jpg" alt="" class="w-full h-40 object-cover"></a>
-						<a href="./images/gallery/Genius remote/2.jpg" data-fancybox="genius" class="block rounded-lg overflow-hidden border border-emerald-100 hover:border-emerald-300"><img src="./images/thumbnails/Genius remote/2.jpg" alt="" class="w-full h-40 object-cover"></a>
-						<a href="./images/gallery/Genius remote/3.jpg" data-fancybox="genius" class="block rounded-lg overflow-hidden border border-emerald-100 hover:border-emerald-300"><img src="./images/thumbnails/Genius remote/3.jpg" alt="" class="w-full h-40 object-cover"></a>
-						<a href="./images/gallery/Genius remote/4.jpg" data-fancybox="genius" class="block rounded-lg overflow-hidden border border-emerald-100 hover:border-emerald-300"><img src="./images/thumbnails/Genius remote/4.jpg" alt="" class="w-full h-40 object-cover"></a>
-						<a href="./images/gallery/Genius remote/5.jpg" data-fancybox="genius" class="block rounded-lg overflow-hidden border border-emerald-100 hover:border-emerald-300"><img src="./images/thumbnails/Genius remote/5.jpg" alt="" class="w-full h-40 object-cover"></a>
-					</div>
-				</div>
-
-				<div class="glass-card p-6 mb-8">
-					<h3 class="text-xl font-bold text-emerald-800 mb-4">Fan</h3>
-					<div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-4">
-						<a href="./images/gallery/Fan/1.jpg" data-fancybox="fan" class="block rounded-lg overflow-hidden border border-emerald-100 hover:border-emerald-300"><img src="./images/thumbnails/Fan/1.jpg" alt="" class="w-full h-40 object-cover"></a>
-						<a href="./images/gallery/Fan/2.jpg" data-fancybox="fan" class="block rounded-lg overflow-hidden border border-emerald-100 hover:border-emerald-300"><img src="./images/thumbnails/Fan/2.jpg" alt="" class="w-full h-40 object-cover"></a>
-						<a href="./images/gallery/Fan/3.jpg" data-fancybox="fan" class="block rounded-lg overflow-hidden border border-emerald-100 hover:border-emerald-300"><img src="./images/thumbnails/Fan/3.jpg" alt="" class="w-full h-40 object-cover"></a>
-						<a href="./images/gallery/Fan/4.jpg" data-fancybox="fan" class="block rounded-lg overflow-hidden border border-emerald-100 hover:border-emerald-300"><img src="./images/thumbnails/Fan/4.jpg" alt="" class="w-full h-40 object-cover"></a>
-						<a href="./images/gallery/Fan/5.jpg" data-fancybox="fan" class="block rounded-lg overflow-hidden border border-emerald-100 hover:border-emerald-300"><img src="./images/thumbnails/Fan/5.jpg" alt="" class="w-full h-40 object-cover"></a>
-						<a href="./images/gallery/Fan/7.jpg" data-fancybox="fan" class="block rounded-lg overflow-hidden border border-emerald-100 hover:border-emerald-300"><img src="./images/thumbnails/Fan/7.jpg" alt="" class="w-full h-40 object-cover"></a>
-						<a href="./images/gallery/Fan/8.jpg" data-fancybox="fan" class="block rounded-lg overflow-hidden border border-emerald-100 hover:border-emerald-300"><img src="./images/thumbnails/Fan/8.jpg" alt="" class="w-full h-40 object-cover"></a>
-						<a href="./images/gallery/Fan/9.jpg" data-fancybox="fan" class="block rounded-lg overflow-hidden border border-emerald-100 hover:border-emerald-300"><img src="./images/thumbnails/Fan/9.jpg" alt="" class="w-full h-40 object-cover"></a>
-					</div>
-				</div>
-
-				<div class="glass-card p-6 mb-8">
-					<h3 class="text-xl font-bold text-emerald-800 mb-4">Ring</h3>
-					<div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-4">
-						<a href="./images/gallery/Ring/1.jpg" data-fancybox="ring" class="block rounded-lg overflow-hidden border border-emerald-100 hover:border-emerald-300"><img src="./images/thumbnails/Ring/1.jpg" alt="" class="w-full h-40 object-cover"></a>
-						<a href="./images/gallery/Ring/2.jpg" data-fancybox="ring" class="block rounded-lg overflow-hidden border border-emerald-100 hover:border-emerald-300"><img src="./images/thumbnails/Ring/2.jpg" alt="" class="w-full h-40 object-cover"></a>
-						<a href="./images/gallery/Ring/3.jpg" data-fancybox="ring" class="block rounded-lg overflow-hidden border border-emerald-100 hover:border-emerald-300"><img src="./images/thumbnails/Ring/3.jpg" alt="" class="w-full h-40 object-cover"></a>
-						<a href="./images/gallery/Ring/4.jpg" data-fancybox="ring" class="block rounded-lg overflow-hidden border border-emerald-100 hover:border-emerald-300"><img src="./images/thumbnails/Ring/4.jpg" alt="" class="w-full h-40 object-cover"></a>
-						<a href="./images/gallery/Ring/5.jpg" data-fancybox="ring" class="block rounded-lg overflow-hidden border border-emerald-100 hover:border-emerald-300"><img src="./images/thumbnails/Ring/5.jpg" alt="" class="w-full h-40 object-cover"></a>
-						<a href="./images/gallery/Ring/6.jpg" data-fancybox="ring" class="block rounded-lg overflow-hidden border border-emerald-100 hover:border-emerald-300"><img src="./images/thumbnails/Ring/6.jpg" alt="" class="w-full h-40 object-cover"></a>
-						<a href="./images/gallery/Ring/7.jpg" data-fancybox="ring" class="block rounded-lg overflow-hidden border border-emerald-100 hover:border-emerald-300"><img src="./images/thumbnails/Ring/7.jpg" alt="" class="w-full h-40 object-cover"></a>
-						<a href="./images/gallery/Ring/8.jpg" data-fancybox="ring" class="block rounded-lg overflow-hidden border border-emerald-100 hover:border-emerald-300"><img src="./images/thumbnails/Ring/8.jpg" alt="" class="w-full h-40 object-cover"></a>
-					</div>
-				</div>
+			<div class="gallery is-square mt-5" data-gallery="space-racer-galaxy-racing">
+				<a href="./images/large/gallery/SpaceRacer/render_1.webp" data-lb="image" data-title="Space Racer – Galaxy Racing"><img src="./images/thumbs/gallery/SpaceRacer/render_1.webp" alt="Space Racer – Galaxy Racing, screenshot 1" width="800" height="800" loading="lazy" decoding="async"></a>
+				<a href="./images/large/gallery/SpaceRacer/render_2.webp" data-lb="image" data-title="Space Racer – Galaxy Racing"><img src="./images/thumbs/gallery/SpaceRacer/render_2.webp" alt="Space Racer – Galaxy Racing, screenshot 2" width="689" height="689" loading="lazy" decoding="async"></a>
+				<a href="./images/large/gallery/SpaceRacer/render_3.webp" data-lb="image" data-title="Space Racer – Galaxy Racing"><img src="./images/thumbs/gallery/SpaceRacer/render_3.webp" alt="Space Racer – Galaxy Racing, screenshot 3" width="800" height="800" loading="lazy" decoding="async"></a>
+				<a href="./images/large/gallery/SpaceRacer/render_4.webp" data-lb="image" data-title="Space Racer – Galaxy Racing"><img src="./images/thumbs/gallery/SpaceRacer/render_4.webp" alt="Space Racer – Galaxy Racing, screenshot 4" width="730" height="800" loading="lazy" decoding="async"></a>
+				<a href="./images/large/gallery/SpaceRacer/1.webp" data-lb="image" data-title="Space Racer – Galaxy Racing"><img src="./images/thumbs/gallery/SpaceRacer/1.webp" alt="Space Racer – Galaxy Racing, screenshot 5" width="355" height="800" loading="lazy" decoding="async"></a>
+				<a href="./images/large/gallery/SpaceRacer/2.webp" data-lb="image" data-title="Space Racer – Galaxy Racing"><img src="./images/thumbs/gallery/SpaceRacer/2.webp" alt="Space Racer – Galaxy Racing, screenshot 6" width="800" height="748" loading="lazy" decoding="async"></a>
+				<a href="./images/large/gallery/SpaceRacer/map_2.webp" data-lb="image" data-title="Space Racer – Galaxy Racing"><img src="./images/thumbs/gallery/SpaceRacer/map_2.webp" alt="Space Racer – Galaxy Racing, screenshot 7" width="800" height="748" loading="lazy" decoding="async"></a>
+				<a href="./images/large/gallery/SpaceRacer/map_3.webp" data-lb="image" data-title="Space Racer – Galaxy Racing"><img src="./images/thumbs/gallery/SpaceRacer/map_3.webp" alt="Space Racer – Galaxy Racing, screenshot 8" width="663" height="800" loading="lazy" decoding="async"></a>
+				<a href="./images/large/gallery/SpaceRacer/map_4.webp" data-lb="image" data-title="Space Racer – Galaxy Racing"><img src="./images/thumbs/gallery/SpaceRacer/map_4.webp" alt="Space Racer – Galaxy Racing, screenshot 9" width="651" height="800" loading="lazy" decoding="async"></a>
+				<a href="./images/large/gallery/SpaceRacer/map_5.webp" data-lb="image" data-title="Space Racer – Galaxy Racing"><img src="./images/thumbs/gallery/SpaceRacer/map_5.webp" alt="Space Racer – Galaxy Racing, screenshot 10" width="800" height="547" loading="lazy" decoding="async"></a>
+				<a href="./images/large/gallery/SpaceRacer/map_6.webp" data-lb="image" data-title="Space Racer – Galaxy Racing"><img src="./images/thumbs/gallery/SpaceRacer/map_6.webp" alt="Space Racer – Galaxy Racing, screenshot 11" width="800" height="493" loading="lazy" decoding="async"></a>
+				<a href="./images/large/gallery/SpaceRacer/map_7.webp" data-lb="image" data-title="Space Racer – Galaxy Racing"><img src="./images/thumbs/gallery/SpaceRacer/map_7.webp" alt="Space Racer – Galaxy Racing, screenshot 12" width="770" height="800" loading="lazy" decoding="async"></a>
 			</div>
-		</section>
-		</div>
+		</div></section>
+
+		<section class="wrap" id="long-island-laboratory-basement" aria-labelledby="long-island-laboratory-basement-h"><div class="border-t border-line py-10">
+			<h2 id="long-island-laboratory-basement-h" class="text-2xl font-bold tracking-tight">Long Island Laboratory basement</h2>
+
+			<div class="gallery mt-5" data-gallery="long-island-laboratory-basement">
+				<a href="./images/large/gallery/LongIslandBasement/1.webp" data-lb="image" data-title="Long Island Laboratory basement"><img src="./images/thumbs/gallery/LongIslandBasement/1.webp" alt="Long Island Laboratory basement, screenshot 1" width="800" height="436" loading="lazy" decoding="async"></a>
+				<a href="./images/large/gallery/LongIslandBasement/2.webp" data-lb="image" data-title="Long Island Laboratory basement"><img src="./images/thumbs/gallery/LongIslandBasement/2.webp" alt="Long Island Laboratory basement, screenshot 2" width="800" height="485" loading="lazy" decoding="async"></a>
+				<a href="./images/large/gallery/LongIslandBasement/3.webp" data-lb="image" data-title="Long Island Laboratory basement"><img src="./images/thumbs/gallery/LongIslandBasement/3.webp" alt="Long Island Laboratory basement, screenshot 3" width="800" height="433" loading="lazy" decoding="async"></a>
+				<a href="./images/large/gallery/LongIslandBasement/4.webp" data-lb="image" data-title="Long Island Laboratory basement"><img src="./images/thumbs/gallery/LongIslandBasement/4.webp" alt="Long Island Laboratory basement, screenshot 4" width="800" height="429" loading="lazy" decoding="async"></a>
+			</div>
+		</div></section>
+
+		<section class="wrap" id="trafo-station" aria-labelledby="trafo-station-h"><div class="border-t border-line py-10">
+			<h2 id="trafo-station-h" class="text-2xl font-bold tracking-tight">Trafo station</h2>
+
+			<div class="gallery mt-5" data-gallery="trafo-station">
+				<a href="./images/large/gallery/Trafo/1.webp" data-lb="image" data-title="Trafo station"><img src="./images/thumbs/gallery/Trafo/1.webp" alt="Trafo station, screenshot 1" width="800" height="486" loading="lazy" decoding="async"></a>
+				<a href="./images/large/gallery/Trafo/2.webp" data-lb="image" data-title="Trafo station"><img src="./images/thumbs/gallery/Trafo/2.webp" alt="Trafo station, screenshot 2" width="800" height="568" loading="lazy" decoding="async"></a>
+				<a href="./images/large/gallery/Trafo/3.webp" data-lb="image" data-title="Trafo station"><img src="./images/thumbs/gallery/Trafo/3.webp" alt="Trafo station, screenshot 3" width="800" height="536" loading="lazy" decoding="async"></a>
+				<a href="./images/large/gallery/Trafo/4.webp" data-lb="image" data-title="Trafo station"><img src="./images/thumbs/gallery/Trafo/4.webp" alt="Trafo station, screenshot 4" width="800" height="556" loading="lazy" decoding="async"></a>
+			</div>
+		</div></section>
+
+		<section class="wrap" id="de-dion-bouton-8-hp" aria-labelledby="de-dion-bouton-8-hp-h"><div class="border-t border-line py-10">
+			<h2 id="de-dion-bouton-8-hp-h" class="text-2xl font-bold tracking-tight">De Dion Bouton 8 HP</h2>
+
+			<div class="gallery is-square mt-5" data-gallery="de-dion-bouton-8-hp">
+				<a href="./images/large/gallery/De%20Dion%20Bouton%208%20HP/1.webp" data-lb="image" data-title="De Dion Bouton 8 HP"><img src="./images/thumbs/gallery/De%20Dion%20Bouton%208%20HP/1.webp" alt="De Dion Bouton 8 HP, screenshot 1" width="800" height="450" loading="lazy" decoding="async"></a>
+				<a href="./images/large/gallery/De%20Dion%20Bouton%208%20HP/2.webp" data-lb="image" data-title="De Dion Bouton 8 HP"><img src="./images/thumbs/gallery/De%20Dion%20Bouton%208%20HP/2.webp" alt="De Dion Bouton 8 HP, screenshot 2" width="800" height="800" loading="lazy" decoding="async"></a>
+				<a href="./images/large/gallery/De%20Dion%20Bouton%208%20HP/3.webp" data-lb="image" data-title="De Dion Bouton 8 HP"><img src="./images/thumbs/gallery/De%20Dion%20Bouton%208%20HP/3.webp" alt="De Dion Bouton 8 HP, screenshot 3" width="800" height="800" loading="lazy" decoding="async"></a>
+				<a href="./images/large/gallery/De%20Dion%20Bouton%208%20HP/4.webp" data-lb="image" data-title="De Dion Bouton 8 HP"><img src="./images/thumbs/gallery/De%20Dion%20Bouton%208%20HP/4.webp" alt="De Dion Bouton 8 HP, screenshot 4" width="800" height="800" loading="lazy" decoding="async"></a>
+				<a href="./images/large/gallery/De%20Dion%20Bouton%208%20HP/5.webp" data-lb="image" data-title="De Dion Bouton 8 HP"><img src="./images/thumbs/gallery/De%20Dion%20Bouton%208%20HP/5.webp" alt="De Dion Bouton 8 HP, screenshot 5" width="800" height="800" loading="lazy" decoding="async"></a>
+				<a href="./images/large/gallery/De%20Dion%20Bouton%208%20HP/6.webp" data-lb="image" data-title="De Dion Bouton 8 HP"><img src="./images/thumbs/gallery/De%20Dion%20Bouton%208%20HP/6.webp" alt="De Dion Bouton 8 HP, screenshot 6" width="800" height="800" loading="lazy" decoding="async"></a>
+				<a href="./images/large/gallery/De%20Dion%20Bouton%208%20HP/7.webp" data-lb="image" data-title="De Dion Bouton 8 HP"><img src="./images/thumbs/gallery/De%20Dion%20Bouton%208%20HP/7.webp" alt="De Dion Bouton 8 HP, screenshot 7" width="800" height="800" loading="lazy" decoding="async"></a>
+				<a href="./images/large/gallery/De%20Dion%20Bouton%208%20HP/8.webp" data-lb="image" data-title="De Dion Bouton 8 HP"><img src="./images/thumbs/gallery/De%20Dion%20Bouton%208%20HP/8.webp" alt="De Dion Bouton 8 HP, screenshot 8" width="800" height="800" loading="lazy" decoding="async"></a>
+				<a href="./images/large/gallery/De%20Dion%20Bouton%208%20HP/9.webp" data-lb="image" data-title="De Dion Bouton 8 HP"><img src="./images/thumbs/gallery/De%20Dion%20Bouton%208%20HP/9.webp" alt="De Dion Bouton 8 HP, screenshot 9" width="800" height="800" loading="lazy" decoding="async"></a>
+				<a href="./images/large/gallery/De%20Dion%20Bouton%208%20HP/10.webp" data-lb="image" data-title="De Dion Bouton 8 HP"><img src="./images/thumbs/gallery/De%20Dion%20Bouton%208%20HP/10.webp" alt="De Dion Bouton 8 HP, screenshot 10" width="800" height="800" loading="lazy" decoding="async"></a>
+				<a href="./images/large/gallery/De%20Dion%20Bouton%208%20HP/11.webp" data-lb="image" data-title="De Dion Bouton 8 HP"><img src="./images/thumbs/gallery/De%20Dion%20Bouton%208%20HP/11.webp" alt="De Dion Bouton 8 HP, screenshot 11" width="800" height="800" loading="lazy" decoding="async"></a>
+				<a href="./images/large/gallery/De%20Dion%20Bouton%208%20HP/12.webp" data-lb="image" data-title="De Dion Bouton 8 HP"><img src="./images/thumbs/gallery/De%20Dion%20Bouton%208%20HP/12.webp" alt="De Dion Bouton 8 HP, screenshot 12" width="800" height="800" loading="lazy" decoding="async"></a>
+				<a href="./images/large/gallery/De%20Dion%20Bouton%208%20HP/13.webp" data-lb="image" data-title="De Dion Bouton 8 HP"><img src="./images/thumbs/gallery/De%20Dion%20Bouton%208%20HP/13.webp" alt="De Dion Bouton 8 HP, screenshot 13" width="800" height="800" loading="lazy" decoding="async"></a>
+			</div>
+		</div></section>
+
+		<section class="wrap" id="hotel-orient" aria-labelledby="hotel-orient-h"><div class="border-t border-line py-10">
+			<h2 id="hotel-orient-h" class="text-2xl font-bold tracking-tight">Hotel orient</h2>
+
+			<div class="gallery is-square mt-5" data-gallery="hotel-orient">
+				<a href="./images/large/gallery/Hotel%20orient/1.webp" data-lb="image" data-title="Hotel orient"><img src="./images/thumbs/gallery/Hotel%20orient/1.webp" alt="Hotel orient, screenshot 1" width="800" height="800" loading="lazy" decoding="async"></a>
+				<a href="./images/large/gallery/Hotel%20orient/2.webp" data-lb="image" data-title="Hotel orient"><img src="./images/thumbs/gallery/Hotel%20orient/2.webp" alt="Hotel orient, screenshot 2" width="800" height="800" loading="lazy" decoding="async"></a>
+				<a href="./images/large/gallery/Hotel%20orient/3.webp" data-lb="image" data-title="Hotel orient"><img src="./images/thumbs/gallery/Hotel%20orient/3.webp" alt="Hotel orient, screenshot 3" width="800" height="800" loading="lazy" decoding="async"></a>
+				<a href="./images/large/gallery/Hotel%20orient/4.webp" data-lb="image" data-title="Hotel orient"><img src="./images/thumbs/gallery/Hotel%20orient/4.webp" alt="Hotel orient, screenshot 4" width="800" height="800" loading="lazy" decoding="async"></a>
+				<a href="./images/large/gallery/Hotel%20orient/5.webp" data-lb="image" data-title="Hotel orient"><img src="./images/thumbs/gallery/Hotel%20orient/5.webp" alt="Hotel orient, screenshot 5" width="800" height="800" loading="lazy" decoding="async"></a>
+				<a href="./images/large/gallery/Hotel%20orient/6.webp" data-lb="image" data-title="Hotel orient"><img src="./images/thumbs/gallery/Hotel%20orient/6.webp" alt="Hotel orient, screenshot 6" width="800" height="800" loading="lazy" decoding="async"></a>
+				<a href="./images/large/gallery/Hotel%20orient/7.webp" data-lb="image" data-title="Hotel orient"><img src="./images/thumbs/gallery/Hotel%20orient/7.webp" alt="Hotel orient, screenshot 7" width="800" height="800" loading="lazy" decoding="async"></a>
+				<a href="./images/large/gallery/Hotel%20orient/8.webp" data-lb="image" data-title="Hotel orient"><img src="./images/thumbs/gallery/Hotel%20orient/8.webp" alt="Hotel orient, screenshot 8" width="800" height="800" loading="lazy" decoding="async"></a>
+			</div>
+		</div></section>
+
+		<section class="wrap" id="nikola-tesla" aria-labelledby="nikola-tesla-h"><div class="border-t border-line py-10">
+			<h2 id="nikola-tesla-h" class="text-2xl font-bold tracking-tight">Nikola Tesla</h2>
+
+			<div class="gallery mt-5" data-gallery="nikola-tesla">
+				<a href="./images/large/gallery/Tesla/1.webp" data-lb="image" data-title="Nikola Tesla"><img src="./images/thumbs/gallery/Tesla/1.webp" alt="Nikola Tesla, screenshot 1" width="800" height="752" loading="lazy" decoding="async"></a>
+				<a href="./images/large/gallery/Tesla/2.webp" data-lb="image" data-title="Nikola Tesla"><img src="./images/thumbs/gallery/Tesla/2.webp" alt="Nikola Tesla, screenshot 2" width="601" height="800" loading="lazy" decoding="async"></a>
+				<a href="./images/large/gallery/Tesla/3.webp" data-lb="image" data-title="Nikola Tesla"><img src="./images/thumbs/gallery/Tesla/3.webp" alt="Nikola Tesla, screenshot 3" width="800" height="459" loading="lazy" decoding="async"></a>
+				<a href="./images/large/gallery/Tesla/4.webp" data-lb="image" data-title="Nikola Tesla"><img src="./images/thumbs/gallery/Tesla/4.webp" alt="Nikola Tesla, screenshot 4" width="800" height="459" loading="lazy" decoding="async"></a>
+				<a href="./images/large/gallery/Tesla/5.webp" data-lb="image" data-title="Nikola Tesla"><img src="./images/thumbs/gallery/Tesla/5.webp" alt="Nikola Tesla, screenshot 5" width="800" height="459" loading="lazy" decoding="async"></a>
+				<a href="./images/large/gallery/Tesla/6.webp" data-lb="image" data-title="Nikola Tesla"><img src="./images/thumbs/gallery/Tesla/6.webp" alt="Nikola Tesla, screenshot 6" width="800" height="459" loading="lazy" decoding="async"></a>
+				<a href="./images/large/gallery/Tesla/7.webp" data-lb="image" data-title="Nikola Tesla"><img src="./images/thumbs/gallery/Tesla/7.webp" alt="Nikola Tesla, screenshot 7" width="800" height="459" loading="lazy" decoding="async"></a>
+				<a href="./images/large/gallery/Tesla/8.webp" data-lb="image" data-title="Nikola Tesla"><img src="./images/thumbs/gallery/Tesla/8.webp" alt="Nikola Tesla, screenshot 8" width="800" height="459" loading="lazy" decoding="async"></a>
+				<a href="./images/large/gallery/Tesla/9.webp" data-lb="image" data-title="Nikola Tesla"><img src="./images/thumbs/gallery/Tesla/9.webp" alt="Nikola Tesla, screenshot 9" width="800" height="459" loading="lazy" decoding="async"></a>
+				<a href="./images/large/gallery/Tesla/10.webp" data-lb="image" data-title="Nikola Tesla"><img src="./images/thumbs/gallery/Tesla/10.webp" alt="Nikola Tesla, screenshot 10" width="800" height="392" loading="lazy" decoding="async"></a>
+				<a href="./images/large/gallery/Tesla/11.webp" data-lb="image" data-title="Nikola Tesla"><img src="./images/thumbs/gallery/Tesla/11.webp" alt="Nikola Tesla, screenshot 11" width="640" height="329" loading="lazy" decoding="async"></a>
+				<a href="./images/large/gallery/Tesla/12.webp" data-lb="image" data-title="Nikola Tesla"><img src="./images/thumbs/gallery/Tesla/12.webp" alt="Nikola Tesla, screenshot 12" width="720" height="365" loading="lazy" decoding="async"></a>
+				<a href="./images/large/gallery/Tesla/13.webp" data-lb="image" data-title="Nikola Tesla"><img src="./images/thumbs/gallery/Tesla/13.webp" alt="Nikola Tesla, screenshot 13" width="720" height="405" loading="lazy" decoding="async"></a>
+			</div>
+		</div></section>
+
+		<section class="wrap" id="monster-truck" aria-labelledby="monster-truck-h"><div class="border-t border-line py-10">
+			<h2 id="monster-truck-h" class="text-2xl font-bold tracking-tight">Monster truck</h2>
+
+			<div class="gallery is-square mt-5" data-gallery="monster-truck">
+				<a href="./images/large/gallery/Monster%20truck/1.webp" data-lb="image" data-title="Monster truck"><img src="./images/thumbs/gallery/Monster%20truck/1.webp" alt="Monster truck, screenshot 1" width="800" height="800" loading="lazy" decoding="async"></a>
+				<a href="./images/large/gallery/Monster%20truck/2.webp" data-lb="image" data-title="Monster truck"><img src="./images/thumbs/gallery/Monster%20truck/2.webp" alt="Monster truck, screenshot 2" width="800" height="800" loading="lazy" decoding="async"></a>
+				<a href="./images/large/gallery/Monster%20truck/3.webp" data-lb="image" data-title="Monster truck"><img src="./images/thumbs/gallery/Monster%20truck/3.webp" alt="Monster truck, screenshot 3" width="800" height="800" loading="lazy" decoding="async"></a>
+				<a href="./images/large/gallery/Monster%20truck/4.webp" data-lb="image" data-title="Monster truck"><img src="./images/thumbs/gallery/Monster%20truck/4.webp" alt="Monster truck, screenshot 4" width="800" height="800" loading="lazy" decoding="async"></a>
+				<a href="./images/large/gallery/Monster%20truck/5.webp" data-lb="image" data-title="Monster truck"><img src="./images/thumbs/gallery/Monster%20truck/5.webp" alt="Monster truck, screenshot 5" width="800" height="800" loading="lazy" decoding="async"></a>
+				<a href="./images/large/gallery/Monster%20truck/6.webp" data-lb="image" data-title="Monster truck"><img src="./images/thumbs/gallery/Monster%20truck/6.webp" alt="Monster truck, screenshot 6" width="800" height="800" loading="lazy" decoding="async"></a>
+				<a href="./images/large/gallery/Monster%20truck/7.webp" data-lb="image" data-title="Monster truck"><img src="./images/thumbs/gallery/Monster%20truck/7.webp" alt="Monster truck, screenshot 7" width="800" height="800" loading="lazy" decoding="async"></a>
+				<a href="./images/large/gallery/Monster%20truck/8.webp" data-lb="image" data-title="Monster truck"><img src="./images/thumbs/gallery/Monster%20truck/8.webp" alt="Monster truck, screenshot 8" width="800" height="800" loading="lazy" decoding="async"></a>
+			</div>
+		</div></section>
+
+		<section class="wrap" id="dodge-charger" aria-labelledby="dodge-charger-h"><div class="border-t border-line py-10">
+			<h2 id="dodge-charger-h" class="text-2xl font-bold tracking-tight">Dodge Charger</h2>
+
+			<div class="gallery mt-5" data-gallery="dodge-charger">
+				<a href="./images/large/gallery/Dodge%20Charger/1.webp" data-lb="image" data-title="Dodge Charger"><img src="./images/thumbs/gallery/Dodge%20Charger/1.webp" alt="Dodge Charger, screenshot 1" width="800" height="800" loading="lazy" decoding="async"></a>
+				<a href="./images/large/gallery/Dodge%20Charger/2.webp" data-lb="image" data-title="Dodge Charger"><img src="./images/thumbs/gallery/Dodge%20Charger/2.webp" alt="Dodge Charger, screenshot 2" width="800" height="400" loading="lazy" decoding="async"></a>
+				<a href="./images/large/gallery/Dodge%20Charger/3.webp" data-lb="image" data-title="Dodge Charger"><img src="./images/thumbs/gallery/Dodge%20Charger/3.webp" alt="Dodge Charger, screenshot 3" width="800" height="400" loading="lazy" decoding="async"></a>
+				<a href="./images/large/gallery/Dodge%20Charger/4.webp" data-lb="image" data-title="Dodge Charger"><img src="./images/thumbs/gallery/Dodge%20Charger/4.webp" alt="Dodge Charger, screenshot 4" width="800" height="400" loading="lazy" decoding="async"></a>
+				<a href="./images/large/gallery/Dodge%20Charger/5.webp" data-lb="image" data-title="Dodge Charger"><img src="./images/thumbs/gallery/Dodge%20Charger/5.webp" alt="Dodge Charger, screenshot 5" width="800" height="400" loading="lazy" decoding="async"></a>
+				<a href="./images/large/gallery/Dodge%20Charger/6.webp" data-lb="image" data-title="Dodge Charger"><img src="./images/thumbs/gallery/Dodge%20Charger/6.webp" alt="Dodge Charger, screenshot 6" width="800" height="400" loading="lazy" decoding="async"></a>
+			</div>
+		</div></section>
+
+		<section class="wrap" id="bugatti-veyron" aria-labelledby="bugatti-veyron-h"><div class="border-t border-line py-10">
+			<h2 id="bugatti-veyron-h" class="text-2xl font-bold tracking-tight">Bugatti Veyron</h2>
+
+			<div class="gallery mt-5" data-gallery="bugatti-veyron">
+				<a href="./images/large/gallery/Bugatti%20Veyron/1.webp" data-lb="image" data-title="Bugatti Veyron"><img src="./images/thumbs/gallery/Bugatti%20Veyron/1.webp" alt="Bugatti Veyron, screenshot 1" width="800" height="800" loading="lazy" decoding="async"></a>
+				<a href="./images/large/gallery/Bugatti%20Veyron/2.webp" data-lb="image" data-title="Bugatti Veyron"><img src="./images/thumbs/gallery/Bugatti%20Veyron/2.webp" alt="Bugatti Veyron, screenshot 2" width="800" height="800" loading="lazy" decoding="async"></a>
+				<a href="./images/large/gallery/Bugatti%20Veyron/3.webp" data-lb="image" data-title="Bugatti Veyron"><img src="./images/thumbs/gallery/Bugatti%20Veyron/3.webp" alt="Bugatti Veyron, screenshot 3" width="800" height="400" loading="lazy" decoding="async"></a>
+				<a href="./images/large/gallery/Bugatti%20Veyron/4.webp" data-lb="image" data-title="Bugatti Veyron"><img src="./images/thumbs/gallery/Bugatti%20Veyron/4.webp" alt="Bugatti Veyron, screenshot 4" width="800" height="400" loading="lazy" decoding="async"></a>
+				<a href="./images/large/gallery/Bugatti%20Veyron/5.webp" data-lb="image" data-title="Bugatti Veyron"><img src="./images/thumbs/gallery/Bugatti%20Veyron/5.webp" alt="Bugatti Veyron, screenshot 5" width="800" height="800" loading="lazy" decoding="async"></a>
+				<a href="./images/large/gallery/Bugatti%20Veyron/6.webp" data-lb="image" data-title="Bugatti Veyron"><img src="./images/thumbs/gallery/Bugatti%20Veyron/6.webp" alt="Bugatti Veyron, screenshot 6" width="800" height="800" loading="lazy" decoding="async"></a>
+			</div>
+		</div></section>
+
+		<section class="wrap" id="genius-remote" aria-labelledby="genius-remote-h"><div class="border-t border-line py-10">
+			<h2 id="genius-remote-h" class="text-2xl font-bold tracking-tight">Genius remote</h2>
+
+			<div class="gallery mt-5" data-gallery="genius-remote">
+				<a href="./images/large/gallery/Genius%20remote/1.webp" data-lb="image" data-title="Genius remote"><img src="./images/thumbs/gallery/Genius%20remote/1.webp" alt="Genius remote, screenshot 1" width="800" height="450" loading="lazy" decoding="async"></a>
+				<a href="./images/large/gallery/Genius%20remote/2.webp" data-lb="image" data-title="Genius remote"><img src="./images/thumbs/gallery/Genius%20remote/2.webp" alt="Genius remote, screenshot 2" width="800" height="450" loading="lazy" decoding="async"></a>
+				<a href="./images/large/gallery/Genius%20remote/3.webp" data-lb="image" data-title="Genius remote"><img src="./images/thumbs/gallery/Genius%20remote/3.webp" alt="Genius remote, screenshot 3" width="800" height="450" loading="lazy" decoding="async"></a>
+				<a href="./images/large/gallery/Genius%20remote/4.webp" data-lb="image" data-title="Genius remote"><img src="./images/thumbs/gallery/Genius%20remote/4.webp" alt="Genius remote, screenshot 4" width="800" height="450" loading="lazy" decoding="async"></a>
+				<a href="./images/large/gallery/Genius%20remote/5.webp" data-lb="image" data-title="Genius remote"><img src="./images/thumbs/gallery/Genius%20remote/5.webp" alt="Genius remote, screenshot 5" width="800" height="450" loading="lazy" decoding="async"></a>
+			</div>
+		</div></section>
+
+		<section class="wrap" id="fan" aria-labelledby="fan-h"><div class="border-t border-line py-10">
+			<h2 id="fan-h" class="text-2xl font-bold tracking-tight">Fan</h2>
+
+			<div class="gallery is-square mt-5" data-gallery="fan">
+				<a href="./images/large/gallery/Fan/1.webp" data-lb="image" data-title="Fan"><img src="./images/thumbs/gallery/Fan/1.webp" alt="Fan, screenshot 1" width="800" height="800" loading="lazy" decoding="async"></a>
+				<a href="./images/large/gallery/Fan/2.webp" data-lb="image" data-title="Fan"><img src="./images/thumbs/gallery/Fan/2.webp" alt="Fan, screenshot 2" width="800" height="800" loading="lazy" decoding="async"></a>
+				<a href="./images/large/gallery/Fan/3.webp" data-lb="image" data-title="Fan"><img src="./images/thumbs/gallery/Fan/3.webp" alt="Fan, screenshot 3" width="800" height="800" loading="lazy" decoding="async"></a>
+				<a href="./images/large/gallery/Fan/4.webp" data-lb="image" data-title="Fan"><img src="./images/thumbs/gallery/Fan/4.webp" alt="Fan, screenshot 4" width="800" height="800" loading="lazy" decoding="async"></a>
+				<a href="./images/large/gallery/Fan/5.webp" data-lb="image" data-title="Fan"><img src="./images/thumbs/gallery/Fan/5.webp" alt="Fan, screenshot 5" width="800" height="800" loading="lazy" decoding="async"></a>
+				<a href="./images/large/gallery/Fan/7.webp" data-lb="image" data-title="Fan"><img src="./images/thumbs/gallery/Fan/7.webp" alt="Fan, screenshot 6" width="800" height="800" loading="lazy" decoding="async"></a>
+				<a href="./images/large/gallery/Fan/8.webp" data-lb="image" data-title="Fan"><img src="./images/thumbs/gallery/Fan/8.webp" alt="Fan, screenshot 7" width="800" height="800" loading="lazy" decoding="async"></a>
+				<a href="./images/large/gallery/Fan/9.webp" data-lb="image" data-title="Fan"><img src="./images/thumbs/gallery/Fan/9.webp" alt="Fan, screenshot 8" width="800" height="800" loading="lazy" decoding="async"></a>
+			</div>
+		</div></section>
+
+		<section class="wrap" id="ring" aria-labelledby="ring-h"><div class="border-t border-line py-10">
+			<h2 id="ring-h" class="text-2xl font-bold tracking-tight">Ring</h2>
+
+			<div class="gallery is-square mt-5" data-gallery="ring">
+				<a href="./images/large/gallery/Ring/1.webp" data-lb="image" data-title="Ring"><img src="./images/thumbs/gallery/Ring/1.webp" alt="Ring, screenshot 1" width="800" height="800" loading="lazy" decoding="async"></a>
+				<a href="./images/large/gallery/Ring/2.webp" data-lb="image" data-title="Ring"><img src="./images/thumbs/gallery/Ring/2.webp" alt="Ring, screenshot 2" width="800" height="800" loading="lazy" decoding="async"></a>
+				<a href="./images/large/gallery/Ring/3.webp" data-lb="image" data-title="Ring"><img src="./images/thumbs/gallery/Ring/3.webp" alt="Ring, screenshot 3" width="800" height="800" loading="lazy" decoding="async"></a>
+				<a href="./images/large/gallery/Ring/4.webp" data-lb="image" data-title="Ring"><img src="./images/thumbs/gallery/Ring/4.webp" alt="Ring, screenshot 4" width="800" height="800" loading="lazy" decoding="async"></a>
+				<a href="./images/large/gallery/Ring/5.webp" data-lb="image" data-title="Ring"><img src="./images/thumbs/gallery/Ring/5.webp" alt="Ring, screenshot 5" width="800" height="800" loading="lazy" decoding="async"></a>
+				<a href="./images/large/gallery/Ring/6.webp" data-lb="image" data-title="Ring"><img src="./images/thumbs/gallery/Ring/6.webp" alt="Ring, screenshot 6" width="800" height="800" loading="lazy" decoding="async"></a>
+				<a href="./images/large/gallery/Ring/7.webp" data-lb="image" data-title="Ring"><img src="./images/thumbs/gallery/Ring/7.webp" alt="Ring, screenshot 7" width="800" height="800" loading="lazy" decoding="async"></a>
+				<a href="./images/large/gallery/Ring/8.webp" data-lb="image" data-title="Ring"><img src="./images/thumbs/gallery/Ring/8.webp" alt="Ring, screenshot 8" width="800" height="800" loading="lazy" decoding="async"></a>
+			</div>
+		</div></section>
 	</main>
 
-	<footer class="py-8 px-4 bg-white border-t border-emerald-100 text-center text-gray-600 text-sm">
-		<p>© 2025 Miloš Novaković. All rights reserved.</p>
+	<footer class="border-t border-line">
+		<div class="wrap flex flex-col gap-4 py-8 text-sm text-muted sm:flex-row sm:items-center sm:justify-between">
+			<p>© <span data-year>2026</span> Miloš Novaković</p>
+			<div class="flex gap-5">
+				<a href="mailto:milosnovakovic91@gmail.com" class="hover:text-ink">Email</a>
+				<a href="https://www.linkedin.com/in/milosnovakovic91/" class="hover:text-ink" target="_blank" rel="noopener">LinkedIn</a>
+			</div>
+		</div>
 	</footer>
 
-	<div class="to-top fixed right-8 bottom-8 w-12 h-12 rounded-full bg-emerald-500 text-white flex items-center justify-center shadow-lg opacity-0 pointer-events-none z-40 transition-all duration-300 hover:bg-emerald-600">
-		<i class="fas fa-arrow-up"></i>
-	</div>
-
-	<script src="https://code.jquery.com/jquery-3.4.1.min.js" integrity="sha256-CSXorXvZcTkaix6Yvo6HppcZGetbYMGWSFlBw8HfCJo=" crossorigin="anonymous"></script>
-	<script src="https://cdn.jsdelivr.net/gh/fancyapps/fancybox@3.5.7/dist/jquery.fancybox.min.js"></script>
-	<script src="./script/myscript.js"></script>
-	<script>
-		document.getElementById('menu-btn').addEventListener('click', function() { document.querySelector('.mobile-menu').classList.toggle('hidden'); });
-		document.querySelectorAll('.mobile-menu a').forEach(function(link) { link.addEventListener('click', function() { document.querySelector('.mobile-menu').classList.add('hidden'); }); });
-		var toTop = document.querySelector('.to-top');
-		window.addEventListener('scroll', function() {
-			if (window.scrollY >= 400) { toTop.classList.remove('opacity-0', 'pointer-events-none'); toTop.classList.add('opacity-100'); }
-			else { toTop.classList.add('opacity-0', 'pointer-events-none'); toTop.classList.remove('opacity-100'); }
-		});
-		toTop.addEventListener('click', function() { window.scrollTo({ top: 0, behavior: 'smooth' }); });
-	</script>
+	<script src="./script/site.js" defer></script>
 </body>
-
 </html>

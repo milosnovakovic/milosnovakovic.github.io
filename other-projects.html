@@ -1,257 +1,233 @@
 <!DOCTYPE html>
-<html lang="en">
-
+<html lang="en" data-theme="dark">
 <head>
-    <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
-    <meta name="viewport" content="width=device-width,initial-scale=1">
-    <title>Other Projects — Milos Novakovic Portfolio</title>
-    <link rel="icon" href="favicon.png" type="image/png">
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/fancyapps/fancybox@3.5.7/dist/jquery.fancybox.min.css" />
-    <link href="./css/font-awesome/all.min.css" rel="stylesheet">
-    <link rel="stylesheet" href="./css/tailwind.css">
-    <link rel="stylesheet" href="./css/style.css" type="text/css">
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Side projects | Miloš Novaković</title>
+	<meta name="description" content="Games, live wallpapers and tools I built on my own time: browser games, Android releases, a Windows normal-map generator and a few things still in progress.">
+	<link rel="canonical" href="https://milosnovakovic.github.io/other-projects.html">
+	<meta property="og:type" content="website">
+	<meta property="og:title" content="Side projects | Miloš Novaković">
+	<meta property="og:description" content="Games, live wallpapers and tools I built on my own time: browser games, Android releases, a Windows normal-map generator and a few things still in progress.">
+	<meta property="og:image" content="https://milosnovakovic.github.io/images/preview.jpg">
+	<meta property="og:url" content="https://milosnovakovic.github.io/other-projects.html">
+	<meta name="twitter:card" content="summary_large_image">
+	<meta name="theme-color" content="#17181c">
+	<link rel="icon" href="favicon.png" type="image/png">
+	<script>try{var t=localStorage.getItem('theme');if(t)document.documentElement.setAttribute('data-theme',t)}catch(e){}</script>
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,500..800&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+	<link rel="stylesheet" href="./css/tailwind.css">
 </head>
+<body>
+	<a href="#main" class="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[60] focus:rounded-full focus:bg-accent focus:px-4 focus:py-2 focus:text-on-accent">Skip to content</a>
+	<header class="sticky top-0 z-50 border-b border-line/70 bg-bg/80 backdrop-blur-md">
+		<nav class="wrap flex h-16 items-center justify-between gap-6" aria-label="Main">
+			<a href="./index.html" class="font-display text-lg font-bold tracking-tight">Miloš Novaković</a>
+			<div class="flex items-center gap-1 sm:gap-2">
+				<div class="mr-4 hidden items-center gap-7 md:flex" >
+				<a href="./index.html#work" class="nav-link">Work</a>
+				<a href="./index.html#experience" class="nav-link">Experience</a>
+				<a href="./index.html#about" class="nav-link">About</a>
+				<a href="./index.html#contact" class="nav-link">Contact</a>
+				</div>
+				<button type="button" class="grid h-10 w-10 place-items-center rounded-full text-muted hover:text-ink [&_svg]:h-5 [&_svg]:w-5" data-theme-toggle aria-label="Switch to light theme">
+					<svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M4.6 4.6l1.4 1.4M18 18l1.4 1.4M2.5 12h2M19.5 12h2M4.6 19.4L6 18M18 6l1.4-1.4"/></svg><svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg>
+				</button>
+				<button type="button" class="grid h-10 w-10 place-items-center rounded-full text-muted hover:text-ink md:hidden [&_svg]:h-6 [&_svg]:w-6" data-menu-button aria-expanded="false" aria-controls="mobile-menu" aria-label="Menu">
+					<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+				</button>
+			</div>
+		</nav>
+		<div id="mobile-menu" class="wrap pb-3 md:hidden" hidden>
+			<a href="./index.html#work" class="block border-t border-line py-3 text-lg">Work</a>
+			<a href="./index.html#experience" class="block border-t border-line py-3 text-lg">Experience</a>
+			<a href="./index.html#about" class="block border-t border-line py-3 text-lg">About</a>
+			<a href="./index.html#contact" class="block border-t border-line py-3 text-lg">Contact</a>
+		</div>
+	</header>
 
-<body class="font-sans text-gray-700 antialiased min-h-screen">
-    <header class="fixed top-0 left-0 right-0 z-50 bg-white/80 backdrop-blur-md border-b border-emerald-100 shadow-sm">
-        <nav class="container mx-auto px-4 py-4 flex items-center justify-between max-w-6xl">
-            <a href="./index.html" class="text-xl font-bold name-gradient">Miloš Novaković</a>
-            <div class="hidden md:flex items-center gap-8">
-                <a href="./index.html#home" class="nav-link">Home</a>
-                <a href="./index.html#about" class="nav-link">About Me</a>
-                <a href="./index.html#skills" class="nav-link">Skills</a>
-                <a href="./index.html#experience" class="nav-link">Experience</a>
-                <a href="./index.html#education" class="nav-link">Education</a>
-                <a href="./index.html#contact" class="nav-link">Contact</a>
-            </div>
-            <button id="menu-btn" class="md:hidden w-10 h-10 flex flex-col justify-center items-center gap-1.5 text-emerald-600" aria-label="Menu">
-                <span class="block w-6 h-0.5 bg-current rounded"></span>
-                <span class="block w-6 h-0.5 bg-current rounded"></span>
-                <span class="block w-6 h-0.5 bg-current rounded"></span>
-            </button>
-        </nav>
-        <div class="mobile-menu hidden md:hidden">
-            <a href="./index.html#home" class="block py-3 px-4 border-b border-gray-100 hover:bg-emerald-50">Home</a>
-            <a href="./index.html#about" class="block py-3 px-4 border-b border-gray-100 hover:bg-emerald-50">About Me</a>
-            <a href="./index.html#skills" class="block py-3 px-4 border-b border-gray-100 hover:bg-emerald-50">Skills</a>
-            <a href="./index.html#experience" class="block py-3 px-4 border-b border-gray-100 hover:bg-emerald-50">Experience</a>
-            <a href="./index.html#education" class="block py-3 px-4 border-b border-gray-100 hover:bg-emerald-50">Education</a>
-            <a href="./index.html#contact" class="block py-3 px-4 hover:bg-emerald-50">Contact</a>
-        </div>
-    </header>
-
-    <main class="pt-20">
-        <div class="section-bg">
-        <section class="py-16 px-4">
-            <div class="container mx-auto max-w-4xl">
-                <div class="glass-card p-8 flex flex-col md:flex-row items-center gap-8">
-                    <div class="flex-shrink-0 w-32 md:w-40">
-                        <img src="./images/other-projects/work-in-progress/1.jpg" alt="Other projects" class="w-full rounded-lg border-2 border-emerald-200 object-cover aspect-square">
-                    </div>
-                    <div class="flex-1 text-center md:text-left">
-                        <h1 class="text-3xl font-bold name-gradient mb-2">Other projects</h1>
-                        <p class="text-emerald-700 font-semibold mb-4">Used Technologies</p>
-                        <div class="flex flex-wrap gap-2 mb-4">
-                            <span class="px-2 py-1 rounded bg-emerald-100 text-emerald-800 text-sm">Unity</span>
-                            <span class="px-2 py-1 rounded bg-emerald-100 text-emerald-800 text-sm">Zenject</span>
-                            <span class="px-2 py-1 rounded bg-emerald-100 text-emerald-800 text-sm">DoTween</span>
-                            <span class="px-2 py-1 rounded bg-emerald-100 text-emerald-800 text-sm">OpenGL</span>
-                            <span class="px-2 py-1 rounded bg-emerald-100 text-emerald-800 text-sm">GLSL</span>
-                            <span class="px-2 py-1 rounded bg-emerald-100 text-emerald-800 text-sm">Windows Forms</span>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <section class="py-16 px-4">
-            <div class="container mx-auto max-w-6xl">
-                <h2 class="section-title">Projects</h2>
+	<main id="main">
+		<section class="wrap pb-12 pt-10 sm:pt-14">
+			<a href="./index.html#work" class="inline-flex items-center gap-1.5 text-sm text-muted hover:text-ink [&_svg]:h-4 [&_svg]:w-4"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>All work</a>
+			<div class="mt-8 flex flex-col gap-6 sm:flex-row sm:items-start">
 				
-				<div class="glass-card p-6 mb-8">
-                    <h3 class="text-xl font-bold text-emerald-800 mb-2">Game wip</h3>
-                    
-                    <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 gap-4">
-                        <a href="./images/other-projects/game-wip/1.jpg" data-fancybox="sheeprunner" class="block rounded-lg overflow-hidden border border-emerald-100 hover:border-emerald-300"><img src="./images/other-projects/game-wip/1.jpg" alt="1" class="w-full h-48 object-cover object-top"></a>
-						<a href="./images/other-projects/game-wip/2.jpg" data-fancybox="sheeprunner" class="block rounded-lg overflow-hidden border border-emerald-100 hover:border-emerald-300"><img src="./images/other-projects/game-wip/2.jpg" alt="1" class="w-full h-48 object-cover object-top"></a>
-						<a href="./images/other-projects/game-wip/3.jpg" data-fancybox="sheeprunner" class="block rounded-lg overflow-hidden border border-emerald-100 hover:border-emerald-300"><img src="./images/other-projects/game-wip/3.jpg" alt="1" class="w-full h-48 object-cover object-top"></a>
-						<a href="./images/other-projects/game-wip/4.jpg" data-fancybox="sheeprunner" class="block rounded-lg overflow-hidden border border-emerald-100 hover:border-emerald-300"><img src="./images/other-projects/game-wip/4.jpg" alt="1" class="w-full h-48 object-cover object-top"></a>
-						<a href="./images/other-projects/game-wip/5.jpg" data-fancybox="sheeprunner" class="block rounded-lg overflow-hidden border border-emerald-100 hover:border-emerald-300"><img src="./images/other-projects/game-wip/5.jpg" alt="1" class="w-full h-48 object-cover object-top"></a>
-						<a href="./images/other-projects/game-wip/6.jpg" data-fancybox="sheeprunner" class="block rounded-lg overflow-hidden border border-emerald-100 hover:border-emerald-300"><img src="./images/other-projects/game-wip/6.jpg" alt="1" class="w-full h-48 object-cover object-top"></a>
-						<a href="#wip-3" data-fancybox="wip" class="block rounded-lg overflow-hidden border border-emerald-100 hover:border-emerald-300"><img src="./images/other-projects/game-wip/pewiew.jpg" alt="WIP video 1" class="w-full rounded-lg object-cover aspect-square"></a>
-                    </div>
-					<video controls id="wip-3" style="display:none;"><source src="./images/other-projects/game-wip/gameplay.mp4" type="video/mp4">Your browser doesn't support HTML5 video.</video>
-                </div>
-				
+				<div class="max-w-2xl">
+					<h1 class="h-section" style="font-size:clamp(2.4rem,5vw,3.75rem)">Side projects</h1>
+					
+					<p class="mt-5 text-lg leading-relaxed">Games, live wallpapers and tools I built on my own time: browser games, Android releases, a Windows normal-map generator and a few things still in progress.</p>
+					<p class="mt-4 text-sm text-muted">Built with Unity, Zenject, DoTween, OpenGL, GLSL, Windows Forms</p>
+					
+				</div>
+			</div>
+		</section>
 
-                <div class="glass-card p-6 mb-8">
-                    <h3 class="text-xl font-bold text-emerald-800 mb-2">Sheep Runner</h3>
-                    <a href="https://sheep-runner-365.netlify.app/" target="_blank" rel="noopener" class="link-button inline-flex items-center gap-2 w-auto py-2 px-4 rounded-lg text-sm mb-4"><i class="fas fa-external-link-alt text-xs"></i> Play</a>
-                    <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 gap-4">
-                        <a href="./images/other-projects/sheep-runner/Screenshot_20260201-193702.jpg" data-fancybox="sheeprunner" class="block rounded-lg overflow-hidden border border-emerald-100 hover:border-emerald-300"><img src="./images/other-projects/sheep-runner/Screenshot_20260201-193702.jpg" alt="Sheep Runner 1" class="w-full h-48 object-cover object-top"></a>
-                        <a href="./images/other-projects/sheep-runner/Screenshot_20260201-193711.jpg" data-fancybox="sheeprunner" class="block rounded-lg overflow-hidden border border-emerald-100 hover:border-emerald-300"><img src="./images/other-projects/sheep-runner/Screenshot_20260201-193711.jpg" alt="Sheep Runner 2" class="w-full h-48 object-cover object-top"></a>
-                        <a href="./images/other-projects/sheep-runner/Screenshot_20260201-193735.jpg" data-fancybox="sheeprunner" class="block rounded-lg overflow-hidden border border-emerald-100 hover:border-emerald-300"><img src="./images/other-projects/sheep-runner/Screenshot_20260201-193735.jpg" alt="Sheep Runner 3" class="w-full h-48 object-cover object-top"></a>
-                        <a href="./images/other-projects/sheep-runner/Screenshot_20260201-193755.jpg" data-fancybox="sheeprunner" class="block rounded-lg overflow-hidden border border-emerald-100 hover:border-emerald-300"><img src="./images/other-projects/sheep-runner/Screenshot_20260201-193755.jpg" alt="Sheep Runner 4" class="w-full h-48 object-cover object-top"></a>
-                        <a href="./images/other-projects/sheep-runner/Screenshot_20260201-193800.jpg" data-fancybox="sheeprunner" class="block rounded-lg overflow-hidden border border-emerald-100 hover:border-emerald-300"><img src="./images/other-projects/sheep-runner/Screenshot_20260201-193800.jpg" alt="Sheep Runner 5" class="w-full h-48 object-cover object-top"></a>
-                    </div>
-                </div>
+		<section class="wrap" id="game-wip" aria-labelledby="game-wip-h"><div class="border-t border-line py-10">
+			<h2 id="game-wip-h" class="text-2xl font-bold tracking-tight">Game wip</h2>
 
-                <div class="glass-card p-6 mb-8">
-                    <h3 class="text-xl font-bold text-emerald-800 mb-2">Cheeky Sheep</h3>
-                    <a href="https://cheeky-sheep-365.netlify.app/" target="_blank" rel="noopener" class="link-button inline-flex items-center gap-2 w-auto py-2 px-4 rounded-lg text-sm mb-4"><i class="fas fa-external-link-alt text-xs"></i> Play</a>
-                    <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 gap-4">
-                        <a href="./images/other-projects/cheeky-sheep/Screenshot_20260201-193523.jpg" data-fancybox="cheekysheep" class="block rounded-lg overflow-hidden border border-emerald-100 hover:border-emerald-300"><img src="./images/other-projects/cheeky-sheep/Screenshot_20260201-193523.jpg" alt="Cheeky Sheep 1" class="w-full h-48 object-cover object-top"></a>
-                        <a href="./images/other-projects/cheeky-sheep/Screenshot_20260201-193531.jpg" data-fancybox="cheekysheep" class="block rounded-lg overflow-hidden border border-emerald-100 hover:border-emerald-300"><img src="./images/other-projects/cheeky-sheep/Screenshot_20260201-193531.jpg" alt="Cheeky Sheep 2" class="w-full h-48 object-cover object-top"></a>
-                        <a href="./images/other-projects/cheeky-sheep/Screenshot_20260201-193557.jpg" data-fancybox="cheekysheep" class="block rounded-lg overflow-hidden border border-emerald-100 hover:border-emerald-300"><img src="./images/other-projects/cheeky-sheep/Screenshot_20260201-193557.jpg" alt="Cheeky Sheep 3" class="w-full h-48 object-cover object-top"></a>
-                        <a href="./images/other-projects/cheeky-sheep/Screenshot_20260201-193608.jpg" data-fancybox="cheekysheep" class="block rounded-lg overflow-hidden border border-emerald-100 hover:border-emerald-300"><img src="./images/other-projects/cheeky-sheep/Screenshot_20260201-193608.jpg" alt="Cheeky Sheep 4" class="w-full h-48 object-cover object-top"></a>
-                        <a href="./images/other-projects/cheeky-sheep/Screenshot_20260201-193620.jpg" data-fancybox="cheekysheep" class="block rounded-lg overflow-hidden border border-emerald-100 hover:border-emerald-300"><img src="./images/other-projects/cheeky-sheep/Screenshot_20260201-193620.jpg" alt="Cheeky Sheep 5" class="w-full h-48 object-cover object-top"></a>
-                    </div>
-                </div>
+			<div class="gallery is-portrait mt-5" data-gallery="game-wip">
+				<a href="./images/large/other-projects/game-wip/1.webp" data-lb="image" data-title="Game wip"><img src="./images/thumbs/other-projects/game-wip/1.webp" alt="Game wip, screenshot 1" width="369" height="800" loading="lazy" decoding="async"></a>
+				<a href="./images/large/other-projects/game-wip/2.webp" data-lb="image" data-title="Game wip"><img src="./images/thumbs/other-projects/game-wip/2.webp" alt="Game wip, screenshot 2" width="369" height="800" loading="lazy" decoding="async"></a>
+				<a href="./images/large/other-projects/game-wip/3.webp" data-lb="image" data-title="Game wip"><img src="./images/thumbs/other-projects/game-wip/3.webp" alt="Game wip, screenshot 3" width="369" height="800" loading="lazy" decoding="async"></a>
+				<a href="./images/large/other-projects/game-wip/4.webp" data-lb="image" data-title="Game wip"><img src="./images/thumbs/other-projects/game-wip/4.webp" alt="Game wip, screenshot 4" width="369" height="800" loading="lazy" decoding="async"></a>
+				<a href="./images/large/other-projects/game-wip/5.webp" data-lb="image" data-title="Game wip"><img src="./images/thumbs/other-projects/game-wip/5.webp" alt="Game wip, screenshot 5" width="369" height="800" loading="lazy" decoding="async"></a>
+				<a href="./images/large/other-projects/game-wip/6.webp" data-lb="image" data-title="Game wip"><img src="./images/thumbs/other-projects/game-wip/6.webp" alt="Game wip, screenshot 6" width="369" height="800" loading="lazy" decoding="async"></a>
+				<a href="./images/other-projects/game-wip/gameplay.mp4" data-lb="video" data-title="Game wip" class="is-video" aria-label="Play Game wip video"><img src="./images/thumbs/other-projects/game-wip/pewiew.webp" alt="Game wip video" width="730" height="800" loading="lazy" decoding="async"></a>
+			</div>
+		</div></section>
 
-                <div class="glass-card p-6 mb-8">
-                    <h3 class="text-xl font-bold text-emerald-800 mb-2">Fisher Run</h3>
-                    <a href="https://fisher-run-365.netlify.app/" target="_blank" rel="noopener" class="link-button inline-flex items-center gap-2 w-auto py-2 px-4 rounded-lg text-sm mb-4"><i class="fas fa-external-link-alt text-xs"></i> Play</a>
-                    <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 gap-4">
-                        <a href="./images/other-projects/fisher-run/Screenshot_20260201-193347.jpg" data-fancybox="fisherrun" class="block rounded-lg overflow-hidden border border-emerald-100 hover:border-emerald-300"><img src="./images/other-projects/fisher-run/Screenshot_20260201-193347.jpg" alt="Fisher Run 1" class="w-full h-48 object-cover object-top"></a>
-                        <a href="./images/other-projects/fisher-run/Screenshot_20260201-193407.jpg" data-fancybox="fisherrun" class="block rounded-lg overflow-hidden border border-emerald-100 hover:border-emerald-300"><img src="./images/other-projects/fisher-run/Screenshot_20260201-193407.jpg" alt="Fisher Run 2" class="w-full h-48 object-cover object-top"></a>
-                        <a href="./images/other-projects/fisher-run/Screenshot_20260201-193409.jpg" data-fancybox="fisherrun" class="block rounded-lg overflow-hidden border border-emerald-100 hover:border-emerald-300"><img src="./images/other-projects/fisher-run/Screenshot_20260201-193409.jpg" alt="Fisher Run 3" class="w-full h-48 object-cover object-top"></a>
-                        <a href="./images/other-projects/fisher-run/Screenshot_20260201-193444.jpg" data-fancybox="fisherrun" class="block rounded-lg overflow-hidden border border-emerald-100 hover:border-emerald-300"><img src="./images/other-projects/fisher-run/Screenshot_20260201-193444.jpg" alt="Fisher Run 4" class="w-full h-48 object-cover object-top"></a>
-                        <a href="./images/other-projects/fisher-run/Screenshot_20260201-193503.jpg" data-fancybox="fisherrun" class="block rounded-lg overflow-hidden border border-emerald-100 hover:border-emerald-300"><img src="./images/other-projects/fisher-run/Screenshot_20260201-193503.jpg" alt="Fisher Run 5" class="w-full h-48 object-cover object-top"></a>
-                    </div>
-                </div>
+		<section class="wrap" id="sheep-runner" aria-labelledby="sheep-runner-h"><div class="border-t border-line py-10">
+			<h2 id="sheep-runner-h" class="text-2xl font-bold tracking-tight">Sheep Runner</h2>
+			<div class="mt-4 flex flex-wrap gap-2"><a href="https://sheep-runner-365.netlify.app/" class="btn btn-primary btn-sm" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l10.5-6.5z"/></svg>Play in browser</a></div>
+			<div class="gallery mt-5" data-gallery="sheep-runner">
+				<a href="./images/large/other-projects/sheep-runner/Screenshot_20260201-193702.webp" data-lb="image" data-title="Sheep Runner"><img src="./images/thumbs/other-projects/sheep-runner/Screenshot_20260201-193702.webp" alt="Sheep Runner, screenshot 1" width="800" height="369" loading="lazy" decoding="async"></a>
+				<a href="./images/large/other-projects/sheep-runner/Screenshot_20260201-193711.webp" data-lb="image" data-title="Sheep Runner"><img src="./images/thumbs/other-projects/sheep-runner/Screenshot_20260201-193711.webp" alt="Sheep Runner, screenshot 2" width="800" height="369" loading="lazy" decoding="async"></a>
+				<a href="./images/large/other-projects/sheep-runner/Screenshot_20260201-193735.webp" data-lb="image" data-title="Sheep Runner"><img src="./images/thumbs/other-projects/sheep-runner/Screenshot_20260201-193735.webp" alt="Sheep Runner, screenshot 3" width="800" height="369" loading="lazy" decoding="async"></a>
+				<a href="./images/large/other-projects/sheep-runner/Screenshot_20260201-193755.webp" data-lb="image" data-title="Sheep Runner"><img src="./images/thumbs/other-projects/sheep-runner/Screenshot_20260201-193755.webp" alt="Sheep Runner, screenshot 4" width="800" height="369" loading="lazy" decoding="async"></a>
+				<a href="./images/large/other-projects/sheep-runner/Screenshot_20260201-193800.webp" data-lb="image" data-title="Sheep Runner"><img src="./images/thumbs/other-projects/sheep-runner/Screenshot_20260201-193800.webp" alt="Sheep Runner, screenshot 5" width="800" height="369" loading="lazy" decoding="async"></a>
+			</div>
+		</div></section>
 
-                <div class="glass-card p-6 mb-8">
-                    <h3 class="text-xl font-bold text-emerald-800 mb-4">Trivia Game</h3>
-                    <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 gap-4">
-                        <a href="./images/other-projects/trivia/1.png" data-fancybox="trivia" class="block rounded-lg overflow-hidden border border-emerald-100 hover:border-emerald-300"><img src="./images/other-projects/trivia/1.png" alt="Trivia 1" class="w-full h-48 object-cover object-top"></a>
-                        <a href="./images/other-projects/trivia/2.png" data-fancybox="trivia" class="block rounded-lg overflow-hidden border border-emerald-100 hover:border-emerald-300"><img src="./images/other-projects/trivia/2.png" alt="Trivia 2" class="w-full h-48 object-cover object-top"></a>
-                        <a href="./images/other-projects/trivia/3.png" data-fancybox="trivia" class="block rounded-lg overflow-hidden border border-emerald-100 hover:border-emerald-300"><img src="./images/other-projects/trivia/3.png" alt="Trivia 3" class="w-full h-48 object-cover object-top"></a>
-                        <a href="./images/other-projects/trivia/4.png" data-fancybox="trivia" class="block rounded-lg overflow-hidden border border-emerald-100 hover:border-emerald-300"><img src="./images/other-projects/trivia/4.png" alt="Trivia 4" class="w-full h-48 object-cover object-top"></a>
-                        <a href="./images/other-projects/trivia/1.png" data-fancybox="trivia" class="block rounded-lg overflow-hidden border border-emerald-100 hover:border-emerald-300"><img src="./images/other-projects/trivia/5.png" alt="Trivia 5" class="w-full h-48 object-cover object-top"></a>
-                    </div>
-                </div>
+		<section class="wrap" id="cheeky-sheep" aria-labelledby="cheeky-sheep-h"><div class="border-t border-line py-10">
+			<h2 id="cheeky-sheep-h" class="text-2xl font-bold tracking-tight">Cheeky Sheep</h2>
+			<div class="mt-4 flex flex-wrap gap-2"><a href="https://cheeky-sheep-365.netlify.app/" class="btn btn-primary btn-sm" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l10.5-6.5z"/></svg>Play in browser</a></div>
+			<div class="gallery mt-5" data-gallery="cheeky-sheep">
+				<a href="./images/large/other-projects/cheeky-sheep/Screenshot_20260201-193523.webp" data-lb="image" data-title="Cheeky Sheep"><img src="./images/thumbs/other-projects/cheeky-sheep/Screenshot_20260201-193523.webp" alt="Cheeky Sheep, screenshot 1" width="800" height="369" loading="lazy" decoding="async"></a>
+				<a href="./images/large/other-projects/cheeky-sheep/Screenshot_20260201-193531.webp" data-lb="image" data-title="Cheeky Sheep"><img src="./images/thumbs/other-projects/cheeky-sheep/Screenshot_20260201-193531.webp" alt="Cheeky Sheep, screenshot 2" width="800" height="369" loading="lazy" decoding="async"></a>
+				<a href="./images/large/other-projects/cheeky-sheep/Screenshot_20260201-193557.webp" data-lb="image" data-title="Cheeky Sheep"><img src="./images/thumbs/other-projects/cheeky-sheep/Screenshot_20260201-193557.webp" alt="Cheeky Sheep, screenshot 3" width="800" height="369" loading="lazy" decoding="async"></a>
+				<a href="./images/large/other-projects/cheeky-sheep/Screenshot_20260201-193608.webp" data-lb="image" data-title="Cheeky Sheep"><img src="./images/thumbs/other-projects/cheeky-sheep/Screenshot_20260201-193608.webp" alt="Cheeky Sheep, screenshot 4" width="800" height="369" loading="lazy" decoding="async"></a>
+				<a href="./images/large/other-projects/cheeky-sheep/Screenshot_20260201-193620.webp" data-lb="image" data-title="Cheeky Sheep"><img src="./images/thumbs/other-projects/cheeky-sheep/Screenshot_20260201-193620.webp" alt="Cheeky Sheep, screenshot 5" width="800" height="369" loading="lazy" decoding="async"></a>
+			</div>
+		</div></section>
 
-                <div class="glass-card p-6 mb-8">
-                    <h3 class="text-xl font-bold text-emerald-800 mb-2">Space Racer - Galaxy Racing</h3>
-                    <a href="https://play.google.com/store/apps/details?id=com.MNovakovic.SpaceRacer" class="link-button inline-flex w-auto py-2 px-4 rounded-lg text-sm mb-4">Download</a>
-                    <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 gap-4">
-                        <a href="./images/other-projects/space-racer/1.jpg" data-fancybox="spaceracer" class="block rounded-lg overflow-hidden border border-emerald-100 hover:border-emerald-300"><img src="./images/other-projects/space-racer/1.jpg" alt="Space Racer 1" class="w-full h-48 object-cover object-top"></a>
-                        <a href="./images/other-projects/space-racer/2.jpg" data-fancybox="spaceracer" class="block rounded-lg overflow-hidden border border-emerald-100 hover:border-emerald-300"><img src="./images/other-projects/space-racer/2.jpg" alt="Space Racer 2" class="w-full h-48 object-cover object-top"></a>
-                        <a href="./images/other-projects/space-racer/3.jpg" data-fancybox="spaceracer" class="block rounded-lg overflow-hidden border border-emerald-100 hover:border-emerald-300"><img src="./images/other-projects/space-racer/3.jpg" alt="Space Racer 3" class="w-full h-48 object-cover object-top"></a>
-                        <a href="./images/other-projects/space-racer/4.jpg" data-fancybox="spaceracer" class="block rounded-lg overflow-hidden border border-emerald-100 hover:border-emerald-300"><img src="./images/other-projects/space-racer/4.jpg" alt="Space Racer 4" class="w-full h-48 object-cover object-top"></a>
-                        <a href="./images/other-projects/space-racer/1.jpg" data-fancybox="spaceracer" class="block rounded-lg overflow-hidden border border-emerald-100 hover:border-emerald-300"><img src="./images/other-projects/space-racer/5.jpg" alt="Space Racer 5" class="w-full h-48 object-cover object-top"></a>
-                    </div>
-                </div>
+		<section class="wrap" id="fisher-run" aria-labelledby="fisher-run-h"><div class="border-t border-line py-10">
+			<h2 id="fisher-run-h" class="text-2xl font-bold tracking-tight">Fisher Run</h2>
+			<div class="mt-4 flex flex-wrap gap-2"><a href="https://fisher-run-365.netlify.app/" class="btn btn-primary btn-sm" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l10.5-6.5z"/></svg>Play in browser</a></div>
+			<div class="gallery mt-5" data-gallery="fisher-run">
+				<a href="./images/large/other-projects/fisher-run/Screenshot_20260201-193347.webp" data-lb="image" data-title="Fisher Run"><img src="./images/thumbs/other-projects/fisher-run/Screenshot_20260201-193347.webp" alt="Fisher Run, screenshot 1" width="800" height="369" loading="lazy" decoding="async"></a>
+				<a href="./images/large/other-projects/fisher-run/Screenshot_20260201-193407.webp" data-lb="image" data-title="Fisher Run"><img src="./images/thumbs/other-projects/fisher-run/Screenshot_20260201-193407.webp" alt="Fisher Run, screenshot 2" width="800" height="369" loading="lazy" decoding="async"></a>
+				<a href="./images/large/other-projects/fisher-run/Screenshot_20260201-193409.webp" data-lb="image" data-title="Fisher Run"><img src="./images/thumbs/other-projects/fisher-run/Screenshot_20260201-193409.webp" alt="Fisher Run, screenshot 3" width="800" height="369" loading="lazy" decoding="async"></a>
+				<a href="./images/large/other-projects/fisher-run/Screenshot_20260201-193444.webp" data-lb="image" data-title="Fisher Run"><img src="./images/thumbs/other-projects/fisher-run/Screenshot_20260201-193444.webp" alt="Fisher Run, screenshot 4" width="800" height="369" loading="lazy" decoding="async"></a>
+				<a href="./images/large/other-projects/fisher-run/Screenshot_20260201-193503.webp" data-lb="image" data-title="Fisher Run"><img src="./images/thumbs/other-projects/fisher-run/Screenshot_20260201-193503.webp" alt="Fisher Run, screenshot 5" width="800" height="369" loading="lazy" decoding="async"></a>
+			</div>
+		</div></section>
 
-                <div class="glass-card p-6 mb-8">
-                    <h3 class="text-xl font-bold text-emerald-800 mb-2">Maze Live Wallpaper</h3>
-                    <a href="https://play.google.com/store/apps/details?id=com.MNovakovic.LWMaze" class="link-button inline-flex w-auto py-2 px-4 rounded-lg text-sm mb-4">Download</a>
-                    <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-5 gap-4">
-                        <a href="./images/other-projects/lw-maze/1.jpg" data-fancybox="maze" class="block rounded-lg overflow-hidden border border-emerald-100 hover:border-emerald-300"><img src="./images/other-projects/lw-maze/1.jpg" alt="Maze 1" class="w-full h-48 object-cover object-top"></a>
-                        <a href="./images/other-projects/lw-maze/2.png" data-fancybox="maze" class="block rounded-lg overflow-hidden border border-emerald-100 hover:border-emerald-300"><img src="./images/other-projects/lw-maze/2.png" alt="Maze 2" class="w-full h-48 object-cover object-top"></a>
-                        <a href="./images/other-projects/lw-maze/3.png" data-fancybox="maze" class="block rounded-lg overflow-hidden border border-emerald-100 hover:border-emerald-300"><img src="./images/other-projects/lw-maze/3.png" alt="Maze 3" class="w-full h-48 object-cover object-top"></a>
-                        <a href="./images/other-projects/lw-maze/4.png" data-fancybox="maze" class="block rounded-lg overflow-hidden border border-emerald-100 hover:border-emerald-300"><img src="./images/other-projects/lw-maze/4.png" alt="Maze 4" class="w-full h-48 object-cover object-top"></a>
-                        <a href="./images/other-projects/lw-maze/5.png" data-fancybox="maze" class="block rounded-lg overflow-hidden border border-emerald-100 hover:border-emerald-300"><img src="./images/other-projects/lw-maze/5.png" alt="Maze 5" class="w-full h-48 object-cover object-top"></a>
-                    </div>
-                </div>
+		<section class="wrap" id="trivia-game" aria-labelledby="trivia-game-h"><div class="border-t border-line py-10">
+			<h2 id="trivia-game-h" class="text-2xl font-bold tracking-tight">Trivia Game</h2>
 
-                <div class="glass-card p-6 mb-8">
-                    <h3 class="text-xl font-bold text-emerald-800 mb-2">Magic 8 Ball Live Wallpaper</h3>
-                    <a href="https://play.google.com/store/apps/details?id=com.MNovakovic.LWMagicBall" class="link-button inline-flex w-auto py-2 px-4 rounded-lg text-sm mb-4">Download</a>
-                    <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-5 gap-4">
-                        <a href="./images/other-projects/lw-8-ballmaze/1.jpg" data-fancybox="8ball" class="block rounded-lg overflow-hidden border border-emerald-100 hover:border-emerald-300"><img src="./images/other-projects/lw-8-ball/1.jpg" alt="8 Ball 1" class="w-full h-48 object-cover object-top"></a>
-                        <a href="./images/other-projects/lw-8-ball/2.png" data-fancybox="8ball" class="block rounded-lg overflow-hidden border border-emerald-100 hover:border-emerald-300"><img src="./images/other-projects/lw-8-ball/2.png" alt="8 Ball 2" class="w-full h-48 object-cover object-top"></a>
-                        <a href="./images/other-projects/lw-8-ball/3.png" data-fancybox="8ball" class="block rounded-lg overflow-hidden border border-emerald-100 hover:border-emerald-300"><img src="./images/other-projects/lw-8-ball/3.png" alt="8 Ball 3" class="w-full h-48 object-cover object-top"></a>
-                        <a href="./images/other-projects/lw-8-ball/4.png" data-fancybox="8ball" class="block rounded-lg overflow-hidden border border-emerald-100 hover:border-emerald-300"><img src="./images/other-projects/lw-8-ball/4.png" alt="8 Ball 4" class="w-full h-48 object-cover object-top"></a>
-                        <a href="./images/other-projects/lw-8-ball/5.png" data-fancybox="8ball" class="block rounded-lg overflow-hidden border border-emerald-100 hover:border-emerald-300"><img src="./images/other-projects/lw-8-ball/5.png" alt="8 Ball 5" class="w-full h-48 object-cover object-top"></a>
-                    </div>
-                </div>
+			<div class="gallery is-portrait mt-5" data-gallery="trivia-game">
+				<a href="./images/large/other-projects/trivia/1.webp" data-lb="image" data-title="Trivia Game"><img src="./images/thumbs/other-projects/trivia/1.webp" alt="Trivia Game, screenshot 1" width="356" height="800" loading="lazy" decoding="async"></a>
+				<a href="./images/large/other-projects/trivia/2.webp" data-lb="image" data-title="Trivia Game"><img src="./images/thumbs/other-projects/trivia/2.webp" alt="Trivia Game, screenshot 2" width="358" height="800" loading="lazy" decoding="async"></a>
+				<a href="./images/large/other-projects/trivia/3.webp" data-lb="image" data-title="Trivia Game"><img src="./images/thumbs/other-projects/trivia/3.webp" alt="Trivia Game, screenshot 3" width="359" height="800" loading="lazy" decoding="async"></a>
+				<a href="./images/large/other-projects/trivia/4.webp" data-lb="image" data-title="Trivia Game"><img src="./images/thumbs/other-projects/trivia/4.webp" alt="Trivia Game, screenshot 4" width="358" height="800" loading="lazy" decoding="async"></a>
+				<a href="./images/large/other-projects/trivia/5.webp" data-lb="image" data-title="Trivia Game"><img src="./images/thumbs/other-projects/trivia/5.webp" alt="Trivia Game, screenshot 5" width="447" height="800" loading="lazy" decoding="async"></a>
+			</div>
+		</div></section>
 
-                <div class="glass-card p-6 mb-8">
-                    <h3 class="text-xl font-bold text-emerald-800 mb-2">Dice Live Wallpaper</h3>
-                    <a href="https://play.google.com/store/apps/details?id=com.MNovakovic.LWDice" class="link-button inline-flex w-auto py-2 px-4 rounded-lg text-sm mb-4">Download</a>
-                    <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-5 gap-4">
-                        <a href="./images/other-projects/lw-dice/1.jpg" data-fancybox="dice" class="block rounded-lg overflow-hidden border border-emerald-100 hover:border-emerald-300"><img src="./images/other-projects/lw-dice/1.jpg" alt="Dice 1" class="w-full h-48 object-cover object-top"></a>
-                        <a href="./images/other-projects/lw-dice/2.png" data-fancybox="dice" class="block rounded-lg overflow-hidden border border-emerald-100 hover:border-emerald-300"><img src="./images/other-projects/lw-dice/2.png" alt="Dice 2" class="w-full h-48 object-cover object-top"></a>
-                        <a href="./images/other-projects/lw-dice/3.png" data-fancybox="dice" class="block rounded-lg overflow-hidden border border-emerald-100 hover:border-emerald-300"><img src="./images/other-projects/lw-dice/3.png" alt="Dice 3" class="w-full h-48 object-cover object-top"></a>
-                        <a href="./images/other-projects/lw-dice/4.png" data-fancybox="dice" class="block rounded-lg overflow-hidden border border-emerald-100 hover:border-emerald-300"><img src="./images/other-projects/lw-dice/4.png" alt="Dice 4" class="w-full h-48 object-cover object-top"></a>
-                        <a href="./images/other-projects/lw-dice/5.png" data-fancybox="dice" class="block rounded-lg overflow-hidden border border-emerald-100 hover:border-emerald-300"><img src="./images/other-projects/lw-dice/5.png" alt="Dice 5" class="w-full h-48 object-cover object-top"></a>
-                    </div>
-                </div>
+		<section class="wrap" id="space-racer-galaxy-racing" aria-labelledby="space-racer-galaxy-racing-h"><div class="border-t border-line py-10">
+			<h2 id="space-racer-galaxy-racing-h" class="text-2xl font-bold tracking-tight">Space Racer - Galaxy Racing</h2>
+			<div class="mt-4 flex flex-wrap gap-2"><a href="https://play.google.com/store/apps/details?id=com.MNovakovic.SpaceRacer" class="btn btn-ghost btn-sm" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3.6 2.3a1 1 0 0 0-.35.8v17.8c0 .33.13.61.35.8l10-9.7zM15 13.4l2.6 2.5-11.2 6.3 8.6-8.8zm0-2.8L6.4 1.8l11.2 6.3zM18.9 8.8l2.4 1.4c.9.5.9 1.4 0 1.9l-2.4 1.4-2.8-2.7 2.8-2z"/></svg>Google Play</a></div>
+			<div class="gallery is-portrait mt-5" data-gallery="space-racer-galaxy-racing">
+				<a href="./images/large/other-projects/space-racer/1.webp" data-lb="image" data-title="Space Racer - Galaxy Racing"><img src="./images/thumbs/other-projects/space-racer/1.webp" alt="Space Racer - Galaxy Racing, screenshot 1" width="450" height="800" loading="lazy" decoding="async"></a>
+				<a href="./images/large/other-projects/space-racer/2.webp" data-lb="image" data-title="Space Racer - Galaxy Racing"><img src="./images/thumbs/other-projects/space-racer/2.webp" alt="Space Racer - Galaxy Racing, screenshot 2" width="450" height="800" loading="lazy" decoding="async"></a>
+				<a href="./images/large/other-projects/space-racer/3.webp" data-lb="image" data-title="Space Racer - Galaxy Racing"><img src="./images/thumbs/other-projects/space-racer/3.webp" alt="Space Racer - Galaxy Racing, screenshot 3" width="450" height="800" loading="lazy" decoding="async"></a>
+				<a href="./images/large/other-projects/space-racer/4.webp" data-lb="image" data-title="Space Racer - Galaxy Racing"><img src="./images/thumbs/other-projects/space-racer/4.webp" alt="Space Racer - Galaxy Racing, screenshot 4" width="450" height="800" loading="lazy" decoding="async"></a>
+				<a href="./images/large/other-projects/space-racer/5.webp" data-lb="image" data-title="Space Racer - Galaxy Racing"><img src="./images/thumbs/other-projects/space-racer/5.webp" alt="Space Racer - Galaxy Racing, screenshot 5" width="450" height="800" loading="lazy" decoding="async"></a>
+			</div>
+		</div></section>
 
-                <div class="glass-card p-6 mb-8">
-                    <h3 class="text-xl font-bold text-emerald-800 mb-2">Puzzle escape Alice</h3>
-                    <a href="./images/other-projects/puzzle-escape-alice/puzzle escape alice.apk" download class="link-button inline-flex w-auto py-2 px-4 rounded-lg text-sm mb-4">Download</a>
-                    <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
-                        <a href="./images/other-projects/puzzle-escape-alice/1.png" data-fancybox="pea" class="block rounded-lg overflow-hidden border border-emerald-100 hover:border-emerald-300"><img src="./images/other-projects/puzzle-escape-alice/1.png" alt="Puzzle 1" class="w-full rounded-lg object-cover"></a>
-                        <a href="./images/other-projects/puzzle-escape-alice/2.png" data-fancybox="pea" class="block rounded-lg overflow-hidden border border-emerald-100 hover:border-emerald-300"><img src="./images/other-projects/puzzle-escape-alice/2.png" alt="Puzzle 2" class="w-full rounded-lg object-cover"></a>
-                        <a href="https://youtu.be/VmD-3qvf03g" data-fancybox="pea" class="block rounded-lg overflow-hidden border border-emerald-100 hover:border-emerald-300"><img src="./images/other-projects/puzzle-escape-alice/pea.jpg" alt="Puzzle video" class="w-full rounded-lg object-cover"></a>
-                    </div>
-                </div>
+		<section class="wrap" id="maze-live-wallpaper" aria-labelledby="maze-live-wallpaper-h"><div class="border-t border-line py-10">
+			<h2 id="maze-live-wallpaper-h" class="text-2xl font-bold tracking-tight">Maze Live Wallpaper</h2>
+			<div class="mt-4 flex flex-wrap gap-2"><a href="https://play.google.com/store/apps/details?id=com.MNovakovic.LWMaze" class="btn btn-ghost btn-sm" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3.6 2.3a1 1 0 0 0-.35.8v17.8c0 .33.13.61.35.8l10-9.7zM15 13.4l2.6 2.5-11.2 6.3 8.6-8.8zm0-2.8L6.4 1.8l11.2 6.3zM18.9 8.8l2.4 1.4c.9.5.9 1.4 0 1.9l-2.4 1.4-2.8-2.7 2.8-2z"/></svg>Google Play</a></div>
+			<div class="gallery is-portrait mt-5" data-gallery="maze-live-wallpaper">
+				<a href="./images/large/other-projects/lw-maze/1.webp" data-lb="image" data-title="Maze Live Wallpaper"><img src="./images/thumbs/other-projects/lw-maze/1.webp" alt="Maze Live Wallpaper, screenshot 1" width="369" height="800" loading="lazy" decoding="async"></a>
+				<a href="./images/large/other-projects/lw-maze/2.webp" data-lb="image" data-title="Maze Live Wallpaper"><img src="./images/thumbs/other-projects/lw-maze/2.webp" alt="Maze Live Wallpaper, screenshot 2" width="450" height="800" loading="lazy" decoding="async"></a>
+				<a href="./images/large/other-projects/lw-maze/3.webp" data-lb="image" data-title="Maze Live Wallpaper"><img src="./images/thumbs/other-projects/lw-maze/3.webp" alt="Maze Live Wallpaper, screenshot 3" width="450" height="800" loading="lazy" decoding="async"></a>
+				<a href="./images/large/other-projects/lw-maze/4.webp" data-lb="image" data-title="Maze Live Wallpaper"><img src="./images/thumbs/other-projects/lw-maze/4.webp" alt="Maze Live Wallpaper, screenshot 4" width="450" height="800" loading="lazy" decoding="async"></a>
+				<a href="./images/large/other-projects/lw-maze/5.webp" data-lb="image" data-title="Maze Live Wallpaper"><img src="./images/thumbs/other-projects/lw-maze/5.webp" alt="Maze Live Wallpaper, screenshot 5" width="450" height="800" loading="lazy" decoding="async"></a>
+			</div>
+		</div></section>
 
-                <div class="glass-card p-6 mb-8">
-                    <h3 class="text-xl font-bold text-emerald-800 mb-2">Cube Game</h3>
-                    <a href="./images/other-projects/cube-game/CubeGame-2.0-windows-installer.exe" download class="link-button inline-flex w-auto py-2 px-4 rounded-lg text-sm mb-4">Download</a>
-                    <div class="grid grid-cols-2 sm:grid-cols-4 gap-4">
-                        <a href="./images/other-projects/cube-game/1.jpg" data-fancybox="cube" class="block rounded-lg overflow-hidden border border-emerald-100 hover:border-emerald-300"><img src="./images/other-projects/cube-game/1.jpg" alt="Cube 1" class="w-full rounded-lg object-cover"></a>
-                        <a href="./images/other-projects/cube-game/2.jpg" data-fancybox="cube" class="block rounded-lg overflow-hidden border border-emerald-100 hover:border-emerald-300"><img src="./images/other-projects/cube-game/2.jpg" alt="Cube 2" class="w-full rounded-lg object-cover"></a>
-                        <a href="./images/other-projects/cube-game/3.jpg" data-fancybox="cube" class="block rounded-lg overflow-hidden border border-emerald-100 hover:border-emerald-300"><img src="./images/other-projects/cube-game/3.jpg" alt="Cube 3" class="w-full rounded-lg object-cover"></a>
-                        <a href="./images/other-projects/cube-game/4.jpg" data-fancybox="cube" class="block rounded-lg overflow-hidden border border-emerald-100 hover:border-emerald-300"><img src="./images/other-projects/cube-game/4.jpg" alt="Cube 4" class="w-full rounded-lg object-cover"></a>
-                    </div>
-                </div>
+		<section class="wrap" id="magic-8-ball-live-wallpaper" aria-labelledby="magic-8-ball-live-wallpaper-h"><div class="border-t border-line py-10">
+			<h2 id="magic-8-ball-live-wallpaper-h" class="text-2xl font-bold tracking-tight">Magic 8 Ball Live Wallpaper</h2>
+			<div class="mt-4 flex flex-wrap gap-2"><a href="https://play.google.com/store/apps/details?id=com.MNovakovic.LWMagicBall" class="btn btn-ghost btn-sm" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3.6 2.3a1 1 0 0 0-.35.8v17.8c0 .33.13.61.35.8l10-9.7zM15 13.4l2.6 2.5-11.2 6.3 8.6-8.8zm0-2.8L6.4 1.8l11.2 6.3zM18.9 8.8l2.4 1.4c.9.5.9 1.4 0 1.9l-2.4 1.4-2.8-2.7 2.8-2z"/></svg>Google Play</a></div>
+			<div class="gallery is-portrait mt-5" data-gallery="magic-8-ball-live-wallpaper">
+				<a href="./images/large/other-projects/lw-8-ball/1.webp" data-lb="image" data-title="Magic 8 Ball Live Wallpaper"><img src="./images/thumbs/other-projects/lw-8-ball/1.webp" alt="Magic 8 Ball Live Wallpaper, screenshot 1" width="369" height="800" loading="lazy" decoding="async"></a>
+				<a href="./images/large/other-projects/lw-8-ball/2.webp" data-lb="image" data-title="Magic 8 Ball Live Wallpaper"><img src="./images/thumbs/other-projects/lw-8-ball/2.webp" alt="Magic 8 Ball Live Wallpaper, screenshot 2" width="450" height="800" loading="lazy" decoding="async"></a>
+				<a href="./images/large/other-projects/lw-8-ball/3.webp" data-lb="image" data-title="Magic 8 Ball Live Wallpaper"><img src="./images/thumbs/other-projects/lw-8-ball/3.webp" alt="Magic 8 Ball Live Wallpaper, screenshot 3" width="450" height="800" loading="lazy" decoding="async"></a>
+				<a href="./images/large/other-projects/lw-8-ball/4.webp" data-lb="image" data-title="Magic 8 Ball Live Wallpaper"><img src="./images/thumbs/other-projects/lw-8-ball/4.webp" alt="Magic 8 Ball Live Wallpaper, screenshot 4" width="450" height="800" loading="lazy" decoding="async"></a>
+				<a href="./images/large/other-projects/lw-8-ball/5.webp" data-lb="image" data-title="Magic 8 Ball Live Wallpaper"><img src="./images/thumbs/other-projects/lw-8-ball/5.webp" alt="Magic 8 Ball Live Wallpaper, screenshot 5" width="450" height="800" loading="lazy" decoding="async"></a>
+			</div>
+		</div></section>
 
-                <div class="glass-card p-6 mb-8">
-                    <h3 class="text-xl font-bold text-emerald-800 mb-2">Normal map generator</h3>
-                    <a href="./images/other-projects/normal-map-generator/NormalMapSetup.exe" download class="link-button inline-flex w-auto py-2 px-4 rounded-lg text-sm mb-4">Download</a>
-                    <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
-                        <a href="./images/other-projects/normal-map-generator/1.jpg" data-fancybox="normalmap" class="block rounded-lg overflow-hidden border border-emerald-100 hover:border-emerald-300"><img src="./images/other-projects/normal-map-generator/1.jpg" alt="Normal map 1" class="w-full rounded-lg object-cover"></a>
-                        <a href="./images/other-projects/normal-map-generator/2.jpg" data-fancybox="normalmap" class="block rounded-lg overflow-hidden border border-emerald-100 hover:border-emerald-300"><img src="./images/other-projects/normal-map-generator/2.jpg" alt="Normal map 2" class="w-full rounded-lg object-cover"></a>
-                        <a href="./images/other-projects/normal-map-generator/3.jpg" data-fancybox="normalmap" class="block rounded-lg overflow-hidden border border-emerald-100 hover:border-emerald-300"><img src="./images/other-projects/normal-map-generator/3.jpg" alt="Normal map 3" class="w-full rounded-lg object-cover"></a>
-                    </div>
-                </div>
+		<section class="wrap" id="dice-live-wallpaper" aria-labelledby="dice-live-wallpaper-h"><div class="border-t border-line py-10">
+			<h2 id="dice-live-wallpaper-h" class="text-2xl font-bold tracking-tight">Dice Live Wallpaper</h2>
+			<div class="mt-4 flex flex-wrap gap-2"><a href="https://play.google.com/store/apps/details?id=com.MNovakovic.LWDice" class="btn btn-ghost btn-sm" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3.6 2.3a1 1 0 0 0-.35.8v17.8c0 .33.13.61.35.8l10-9.7zM15 13.4l2.6 2.5-11.2 6.3 8.6-8.8zm0-2.8L6.4 1.8l11.2 6.3zM18.9 8.8l2.4 1.4c.9.5.9 1.4 0 1.9l-2.4 1.4-2.8-2.7 2.8-2z"/></svg>Google Play</a></div>
+			<div class="gallery is-portrait mt-5" data-gallery="dice-live-wallpaper">
+				<a href="./images/large/other-projects/lw-dice/1.webp" data-lb="image" data-title="Dice Live Wallpaper"><img src="./images/thumbs/other-projects/lw-dice/1.webp" alt="Dice Live Wallpaper, screenshot 1" width="369" height="800" loading="lazy" decoding="async"></a>
+				<a href="./images/large/other-projects/lw-dice/2.webp" data-lb="image" data-title="Dice Live Wallpaper"><img src="./images/thumbs/other-projects/lw-dice/2.webp" alt="Dice Live Wallpaper, screenshot 2" width="450" height="800" loading="lazy" decoding="async"></a>
+				<a href="./images/large/other-projects/lw-dice/3.webp" data-lb="image" data-title="Dice Live Wallpaper"><img src="./images/thumbs/other-projects/lw-dice/3.webp" alt="Dice Live Wallpaper, screenshot 3" width="450" height="800" loading="lazy" decoding="async"></a>
+				<a href="./images/large/other-projects/lw-dice/4.webp" data-lb="image" data-title="Dice Live Wallpaper"><img src="./images/thumbs/other-projects/lw-dice/4.webp" alt="Dice Live Wallpaper, screenshot 4" width="450" height="800" loading="lazy" decoding="async"></a>
+				<a href="./images/large/other-projects/lw-dice/5.webp" data-lb="image" data-title="Dice Live Wallpaper"><img src="./images/thumbs/other-projects/lw-dice/5.webp" alt="Dice Live Wallpaper, screenshot 5" width="450" height="800" loading="lazy" decoding="async"></a>
+			</div>
+		</div></section>
 
-                <div class="glass-card p-6 mb-8">
-                    <h3 class="text-xl font-bold text-emerald-800 mb-4">Work in progress</h3>
-                    <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-4">
-                        <a href="./images/other-projects/work-in-progress/1.jpg" data-fancybox="wip" class="block rounded-lg overflow-hidden border border-emerald-100 hover:border-emerald-300"><img src="./images/other-projects/work-in-progress/1.jpg" alt="WIP 1" class="w-full rounded-lg object-cover aspect-square"></a>
-                        <a href="./images/other-projects/work-in-progress/2.jpg" data-fancybox="wip" class="block rounded-lg overflow-hidden border border-emerald-100 hover:border-emerald-300"><img src="./images/other-projects/work-in-progress/2.jpg" alt="WIP 2" class="w-full rounded-lg object-cover aspect-square"></a>
-                        <a href="./images/other-projects/work-in-progress/3.jpg" data-fancybox="wip" class="block rounded-lg overflow-hidden border border-emerald-100 hover:border-emerald-300"><img src="./images/other-projects/work-in-progress/3.jpg" alt="WIP 3" class="w-full rounded-lg object-cover aspect-square"></a>
-                        <a href="./images/other-projects/work-in-progress/4.jpg" data-fancybox="wip" class="block rounded-lg overflow-hidden border border-emerald-100 hover:border-emerald-300"><img src="./images/other-projects/work-in-progress/4.jpg" alt="WIP 4" class="w-full rounded-lg object-cover aspect-square"></a>
-                        <a href="./images/other-projects/work-in-progress/5.jpg" data-fancybox="wip" class="block rounded-lg overflow-hidden border border-emerald-100 hover:border-emerald-300"><img src="./images/other-projects/work-in-progress/5.jpg" alt="WIP 5" class="w-full rounded-lg object-cover aspect-square"></a>
-                        <a href="#wip-1" data-fancybox="wip" class="block rounded-lg overflow-hidden border border-emerald-100 hover:border-emerald-300"><img src="./images/other-projects/work-in-progress/wip-01.jpg" alt="WIP video 1" class="w-full rounded-lg object-cover aspect-square"></a>
-                        <a href="#wip-2" data-fancybox="wip" class="block rounded-lg overflow-hidden border border-emerald-100 hover:border-emerald-300"><img src="./images/other-projects/work-in-progress/wip-02.jpg" alt="WIP video 2" class="w-full rounded-lg object-cover aspect-square"></a>
-                    </div>
-                    <video controls id="wip-1" style="display:none;"><source src="./images/other-projects/work-in-progress/2_video.mp4" type="video/mp4">Your browser doesn't support HTML5 video.</video>
-                    <video controls id="wip-2" style="display:none;"><source src="./images/other-projects/work-in-progress/2_video_1.mp4" type="video/mp4">Your browser doesn't support HTML5 video.</video>
-                </div>
-            </div>
-        </section>
-        </div>
-    </main>
+		<section class="wrap" id="puzzle-escape-alice" aria-labelledby="puzzle-escape-alice-h"><div class="border-t border-line py-10">
+			<h2 id="puzzle-escape-alice-h" class="text-2xl font-bold tracking-tight">Puzzle escape Alice</h2>
+			<div class="mt-4 flex flex-wrap gap-2"><a href="./images/other-projects/puzzle-escape-alice/puzzle%20escape%20alice.apk" class="btn btn-ghost btn-sm" download><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 4v11m0 0l-4.5-4.5M12 15l4.5-4.5M5 19.5h14"/></svg>Android APK</a><a href="https://youtu.be/VmD-3qvf03g" class="btn btn-ghost btn-sm" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="5" width="13" height="14" rx="2"/><path d="M16 10l5-3v10l-5-3"/></svg>Watch video</a></div>
+			<div class="gallery mt-5" data-gallery="puzzle-escape-alice">
+				<a href="./images/large/other-projects/puzzle-escape-alice/1.webp" data-lb="image" data-title="Puzzle escape Alice"><img src="./images/thumbs/other-projects/puzzle-escape-alice/1.webp" alt="Puzzle escape Alice, screenshot 1" width="800" height="450" loading="lazy" decoding="async"></a>
+				<a href="./images/large/other-projects/puzzle-escape-alice/2.webp" data-lb="image" data-title="Puzzle escape Alice"><img src="./images/thumbs/other-projects/puzzle-escape-alice/2.webp" alt="Puzzle escape Alice, screenshot 2" width="800" height="450" loading="lazy" decoding="async"></a>
+			</div>
+		</div></section>
 
-    <footer class="py-8 px-4 bg-white border-t border-emerald-100 text-center text-gray-600 text-sm">
-        <p>© 2025 Miloš Novaković. All rights reserved.</p>
-    </footer>
+		<section class="wrap" id="cube-game" aria-labelledby="cube-game-h"><div class="border-t border-line py-10">
+			<h2 id="cube-game-h" class="text-2xl font-bold tracking-tight">Cube Game</h2>
+			<div class="mt-4 flex flex-wrap gap-2"><a href="./images/other-projects/cube-game/CubeGame-2.0-windows-installer.exe" class="btn btn-ghost btn-sm" download><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 4v11m0 0l-4.5-4.5M12 15l4.5-4.5M5 19.5h14"/></svg>Windows installer</a></div>
+			<div class="gallery mt-5" data-gallery="cube-game">
+				<a href="./images/large/other-projects/cube-game/1.webp" data-lb="image" data-title="Cube Game"><img src="./images/thumbs/other-projects/cube-game/1.webp" alt="Cube Game, screenshot 1" width="566" height="459" loading="lazy" decoding="async"></a>
+				<a href="./images/large/other-projects/cube-game/2.webp" data-lb="image" data-title="Cube Game"><img src="./images/thumbs/other-projects/cube-game/2.webp" alt="Cube Game, screenshot 2" width="800" height="525" loading="lazy" decoding="async"></a>
+				<a href="./images/large/other-projects/cube-game/3.webp" data-lb="image" data-title="Cube Game"><img src="./images/thumbs/other-projects/cube-game/3.webp" alt="Cube Game, screenshot 3" width="800" height="522" loading="lazy" decoding="async"></a>
+				<a href="./images/large/other-projects/cube-game/4.webp" data-lb="image" data-title="Cube Game"><img src="./images/thumbs/other-projects/cube-game/4.webp" alt="Cube Game, screenshot 4" width="800" height="526" loading="lazy" decoding="async"></a>
+			</div>
+		</div></section>
 
-    <div class="to-top fixed right-8 bottom-8 w-12 h-12 rounded-full bg-emerald-500 text-white flex items-center justify-center shadow-lg opacity-0 pointer-events-none z-40 transition-all duration-300 hover:bg-emerald-600">
-        <i class="fas fa-arrow-up"></i>
-    </div>
+		<section class="wrap" id="normal-map-generator" aria-labelledby="normal-map-generator-h"><div class="border-t border-line py-10">
+			<h2 id="normal-map-generator-h" class="text-2xl font-bold tracking-tight">Normal map generator</h2>
+			<div class="mt-4 flex flex-wrap gap-2"><a href="./images/other-projects/normal-map-generator/NormalMapSetup.exe" class="btn btn-ghost btn-sm" download><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 4v11m0 0l-4.5-4.5M12 15l4.5-4.5M5 19.5h14"/></svg>Windows installer</a></div>
+			<div class="gallery mt-5" data-gallery="normal-map-generator">
+				<a href="./images/large/other-projects/normal-map-generator/1.webp" data-lb="image" data-title="Normal map generator"><img src="./images/thumbs/other-projects/normal-map-generator/1.webp" alt="Normal map generator, screenshot 1" width="800" height="544" loading="lazy" decoding="async"></a>
+				<a href="./images/large/other-projects/normal-map-generator/2.webp" data-lb="image" data-title="Normal map generator"><img src="./images/thumbs/other-projects/normal-map-generator/2.webp" alt="Normal map generator, screenshot 2" width="800" height="544" loading="lazy" decoding="async"></a>
+				<a href="./images/large/other-projects/normal-map-generator/3.webp" data-lb="image" data-title="Normal map generator"><img src="./images/thumbs/other-projects/normal-map-generator/3.webp" alt="Normal map generator, screenshot 3" width="800" height="548" loading="lazy" decoding="async"></a>
+			</div>
+		</div></section>
 
-    <script src="https://code.jquery.com/jquery-3.4.1.min.js" integrity="sha256-CSXorXvZcTkaix6Yvo6HppcZGetbYMGWSFlBw8HfCJo=" crossorigin="anonymous"></script>
-    <script src="https://cdn.jsdelivr.net/gh/fancyapps/fancybox@3.5.7/dist/jquery.fancybox.min.js"></script>
-    <script src="./script/myscript.js"></script>
-    <script>
-        document.getElementById('menu-btn').addEventListener('click', function() { document.querySelector('.mobile-menu').classList.toggle('hidden'); });
-        document.querySelectorAll('.mobile-menu a').forEach(function(link) { link.addEventListener('click', function() { document.querySelector('.mobile-menu').classList.add('hidden'); }); });
-        var toTop = document.querySelector('.to-top');
-        window.addEventListener('scroll', function() {
-            if (window.scrollY >= 400) { toTop.classList.remove('opacity-0', 'pointer-events-none'); toTop.classList.add('opacity-100'); }
-            else { toTop.classList.add('opacity-0', 'pointer-events-none'); toTop.classList.remove('opacity-100'); }
-        });
-        toTop.addEventListener('click', function() { window.scrollTo({ top: 0, behavior: 'smooth' }); });
-    </script>
+		<section class="wrap" id="work-in-progress" aria-labelledby="work-in-progress-h"><div class="border-t border-line py-10">
+			<h2 id="work-in-progress-h" class="text-2xl font-bold tracking-tight">Work in progress</h2>
+
+			<div class="gallery is-portrait mt-5" data-gallery="work-in-progress">
+				<a href="./images/large/other-projects/work-in-progress/1.webp" data-lb="image" data-title="Work in progress"><img src="./images/thumbs/other-projects/work-in-progress/1.webp" alt="Work in progress, screenshot 1" width="718" height="800" loading="lazy" decoding="async"></a>
+				<a href="./images/large/other-projects/work-in-progress/2.webp" data-lb="image" data-title="Work in progress"><img src="./images/thumbs/other-projects/work-in-progress/2.webp" alt="Work in progress, screenshot 2" width="331" height="800" loading="lazy" decoding="async"></a>
+				<a href="./images/large/other-projects/work-in-progress/3.webp" data-lb="image" data-title="Work in progress"><img src="./images/thumbs/other-projects/work-in-progress/3.webp" alt="Work in progress, screenshot 3" width="452" height="800" loading="lazy" decoding="async"></a>
+				<a href="./images/large/other-projects/work-in-progress/4.webp" data-lb="image" data-title="Work in progress"><img src="./images/thumbs/other-projects/work-in-progress/4.webp" alt="Work in progress, screenshot 4" width="457" height="639" loading="lazy" decoding="async"></a>
+				<a href="./images/large/other-projects/work-in-progress/5.webp" data-lb="image" data-title="Work in progress"><img src="./images/thumbs/other-projects/work-in-progress/5.webp" alt="Work in progress, screenshot 5" width="309" height="550" loading="lazy" decoding="async"></a>
+				<a href="./images/other-projects/work-in-progress/2_video.mp4" data-lb="video" data-title="Work in progress" class="is-video" aria-label="Play Work in progress video"><img src="./images/thumbs/other-projects/work-in-progress/wip-01.webp" alt="Work in progress video" width="640" height="360" loading="lazy" decoding="async"></a>
+				<a href="./images/other-projects/work-in-progress/2_video_1.mp4" data-lb="video" data-title="Work in progress" class="is-video" aria-label="Play Work in progress video"><img src="./images/thumbs/other-projects/work-in-progress/wip-02.webp" alt="Work in progress video" width="640" height="360" loading="lazy" decoding="async"></a>
+			</div>
+		</div></section>
+	</main>
+
+	<footer class="border-t border-line">
+		<div class="wrap flex flex-col gap-4 py-8 text-sm text-muted sm:flex-row sm:items-center sm:justify-between">
+			<p>© <span data-year>2026</span> Miloš Novaković</p>
+			<div class="flex gap-5">
+				<a href="mailto:milosnovakovic91@gmail.com" class="hover:text-ink">Email</a>
+				<a href="https://www.linkedin.com/in/milosnovakovic91/" class="hover:text-ink" target="_blank" rel="noopener">LinkedIn</a>
+			</div>
+		</div>
+	</footer>
+
+	<script src="./script/site.js" defer></script>
 </body>
-
 </html>
