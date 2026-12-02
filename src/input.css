@@ -192,7 +192,7 @@
     @apply border-[6px] border-panel bg-panel;
     box-shadow: 0 0 0 1px rgb(var(--line)), 0 30px 60px -30px rgb(0 0 0 / .6);
   }
-  .phone video { width: 100%; height: 100%; object-fit: cover; border-radius: 1.3rem; display: block; }
+  .phone video, .phone img { width: 100%; height: 100%; object-fit: cover; border-radius: 1.3rem; display: block; }
   .phone-sound {
     position: absolute; left: 50%; bottom: .9rem; transform: translateX(-50%);
     @apply inline-flex items-center gap-1.5 whitespace-nowrap rounded-full px-3 py-1 text-xs font-medium text-white transition-opacity;
@@ -200,6 +200,27 @@
   }
   .phone-sound svg { width: 14px; height: 14px; }
   .phone:hover .phone-sound, .phone:focus-visible .phone-sound { opacity: 1; }
+
+  /* Landscape variant for browser games: 16:9 screen instead of a phone */
+  .screen {
+    grid-area: phone; position: relative; display: block; overflow: hidden; width: 100%;
+    aspect-ratio: 16 / 9; border-radius: 1rem;
+    @apply border-[6px] border-panel bg-panel;
+    box-shadow: 0 0 0 1px rgb(var(--line)), 0 30px 60px -30px rgb(0 0 0 / .6);
+  }
+  .screen video { width: 100%; height: 100%; object-fit: cover; border-radius: .6rem; display: block; }
+  /* game HUDs fill the frame edges, so the hint only shows on hover/focus */
+  .screen .phone-sound { opacity: 0; }
+  .screen:hover .phone-sound, .screen:focus-visible .phone-sound { opacity: 1; }
+  @media (min-width: 768px) {
+    .feature.is-landscape { grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr); }
+    .feature.is-landscape:nth-of-type(even) { grid-template-columns: minmax(0, 1fr) minmax(0, 1.3fr); }
+    .feature.is-landscape .feature-shots.gallery { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+  }
+  .feature.is-landscape .feature-shots.gallery a { aspect-ratio: 16 / 9; }
+  @media (max-width: 767px) {
+    .feature.is-landscape .feature-shots.gallery a { flex-basis: 72%; }
+  }
 
   .status { @apply inline-flex items-center gap-2 text-sm font-medium text-accent-ink; }
   .status-dot { @apply h-2 w-2 rounded-full bg-accent; box-shadow: 0 0 0 4px rgb(var(--accent) / .2); }

@@ -1129,7 +1129,7 @@ a.work-shot:hover img {
   box-shadow: 0 0 0 1px rgb(var(--line)), 0 30px 60px -30px rgb(0 0 0 / .6);
 }
 
-.phone video {
+.phone video, .phone img {
   width: 100%;
   height: 100%;
   -o-object-fit: cover;
@@ -1173,6 +1173,67 @@ a.work-shot:hover img {
 
 .phone:hover .phone-sound, .phone:focus-visible .phone-sound {
   opacity: 1;
+}
+
+/* Landscape variant for browser games: 16:9 screen instead of a phone */
+
+.screen {
+  grid-area: phone;
+  position: relative;
+  display: block;
+  overflow: hidden;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  border-radius: 1rem;
+  border-width: 6px;
+  --tw-border-opacity: 1;
+  border-color: rgb(var(--panel) / var(--tw-border-opacity, 1));
+  --tw-bg-opacity: 1;
+  background-color: rgb(var(--panel) / var(--tw-bg-opacity, 1));
+  box-shadow: 0 0 0 1px rgb(var(--line)), 0 30px 60px -30px rgb(0 0 0 / .6);
+}
+
+.screen video {
+  width: 100%;
+  height: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
+  border-radius: .6rem;
+  display: block;
+}
+
+/* game HUDs fill the frame edges, so the hint only shows on hover/focus */
+
+.screen .phone-sound {
+  opacity: 0;
+}
+
+.screen:hover .phone-sound, .screen:focus-visible .phone-sound {
+  opacity: 1;
+}
+
+@media (min-width: 768px) {
+  .feature.is-landscape {
+    grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr);
+  }
+
+  .feature.is-landscape:nth-of-type(even) {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.3fr);
+  }
+
+  .feature.is-landscape .feature-shots.gallery {
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+  }
+}
+
+.feature.is-landscape .feature-shots.gallery a {
+  aspect-ratio: 16 / 9;
+}
+
+@media (max-width: 767px) {
+  .feature.is-landscape .feature-shots.gallery a {
+    flex-basis: 72%;
+  }
 }
 
 .status {
