@@ -124,6 +124,11 @@
   }
   .work-shot img { width: 100%; height: 100%; object-fit: cover; object-position: top center; transition: transform .5s ease; }
   a.work-shot:hover img { transform: scale(1.03); }
+  .work-shot video {
+    position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover;
+    opacity: 0; transition: opacity .35s ease; pointer-events: none;
+  }
+  .work-shot.is-playing video { opacity: 1; }
 
   /* Experience timeline */
   .job { @apply grid gap-x-10 gap-y-3 border-t border-line py-8; }

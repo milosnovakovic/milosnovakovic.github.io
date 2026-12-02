@@ -77,6 +77,37 @@
     });
   });
 
+  // ----- Home page: game tiles play their video on hover (mouse only, nothing loads until then) -----
+  var canHover = window.matchMedia && window.matchMedia('(hover: hover) and (pointer: fine)').matches;
+  if (canHover && !reduceMotion) {
+    document.querySelectorAll('[data-hover-video]').forEach(function (shot) {
+      var tile = shot.closest('.work-tile') || shot;
+      var video = null, timer = null;
+      function start() {
+        timer = setTimeout(function () {
+          if (!video) {
+            video = document.createElement('video');
+            video.src = shot.getAttribute('data-hover-video');
+            video.muted = true; video.loop = true; video.playsInline = true;
+            video.setAttribute('aria-hidden', 'true');
+            video.addEventListener('playing', function () { shot.classList.add('is-playing'); });
+            shot.appendChild(video);
+          }
+          var p = video.play(); if (p && p.catch) p.catch(function () {});
+        }, 120); // ignore the pointer just passing over
+      }
+      function stop() {
+        clearTimeout(timer);
+        shot.classList.remove('is-playing');
+        if (video) video.pause();
+      }
+      tile.addEventListener('mouseenter', start);
+      tile.addEventListener('mouseleave', stop);
+      tile.addEventListener('focusin', start);
+      tile.addEventListener('focusout', function (e) { if (!tile.contains(e.relatedTarget)) stop(); });
+    });
+  }
+
   // ----- Lightbox for galleries -----
   var items = Array.prototype.slice.call(document.querySelectorAll('[data-gallery] a[data-lb]'));
   if (!items.length || typeof HTMLDialogElement !== 'function') return;
