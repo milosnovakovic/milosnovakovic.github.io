@@ -55,6 +55,28 @@
   // ----- Footer year -----
   document.querySelectorAll('[data-year]').forEach(function (el) { el.textContent = new Date().getFullYear(); });
 
+  // ----- Muted inline promo videos: play only while on screen, never with reduced motion -----
+  var inlineVideos = document.querySelectorAll('video[data-inline-video]');
+  var reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (inlineVideos.length && !reduceMotion && 'IntersectionObserver' in window) {
+    var vio = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        var v = entry.target;
+        if (entry.isIntersecting) { var p = v.play(); if (p && p.catch) p.catch(function () {}); }
+        else v.pause();
+      });
+    }, { threshold: 0.35 });
+    inlineVideos.forEach(function (v) { v.preload = 'metadata'; vio.observe(v); });
+  }
+
+  // "Watch trailer" buttons open the video item of their gallery
+  document.querySelectorAll('[data-lb-open]').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var link = document.querySelector('[data-gallery="' + btn.getAttribute('data-lb-open') + '"] a[data-lb="video"]');
+      if (link) link.click();
+    });
+  });
+
   // ----- Lightbox for galleries -----
   var items = Array.prototype.slice.call(document.querySelectorAll('[data-gallery] a[data-lb]'));
   if (!items.length || typeof HTMLDialogElement !== 'function') return;

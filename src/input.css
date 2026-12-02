@@ -149,6 +149,69 @@
     background: rgb(var(--accent)) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M8 5v14l11-7z' fill='%231c160a'/%3E%3C/svg%3E") center/24px no-repeat;
   }
 
+  /* Side projects: jump chips, section eyebrows */
+  .chip {
+    @apply inline-flex items-center rounded-full border border-line px-3 py-1 text-sm text-muted transition-colors;
+  }
+  .chip:hover { @apply border-muted text-ink; }
+  .eyebrow { @apply font-sans text-sm font-semibold uppercase text-muted; letter-spacing: .12em; }
+
+  /* Featured project: phone video, copy, screenshot strip */
+  .feature {
+    display: grid; gap: 1.75rem 3rem; padding: 2.5rem 0 3rem;
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-areas: "body" "phone" "shots";
+  }
+  .feature + .feature { @apply border-t border-line; }
+  @media (min-width: 768px) {
+    .feature {
+      grid-template-columns: clamp(220px, 26vw, 300px) minmax(0, 1fr);
+      grid-template-areas: "phone body" "shots shots";
+      align-items: center;
+    }
+    .feature:nth-of-type(even) {
+      grid-template-columns: minmax(0, 1fr) clamp(220px, 26vw, 300px);
+      grid-template-areas: "body phone" "shots shots";
+    }
+  }
+  .feature-body { grid-area: body; max-width: 40rem; }
+  .feature-shots { grid-area: shots; }
+  @media (min-width: 768px) { .feature-shots.gallery { grid-template-columns: repeat(6, minmax(0, 1fr)); } }
+  @media (max-width: 767px) {
+    .feature-shots.gallery {
+      display: flex; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none;
+      margin-inline: -1.25rem; padding-inline: 1.25rem; scroll-padding-inline: 1.25rem;
+    }
+    .feature-shots.gallery::-webkit-scrollbar { display: none; }
+    .feature-shots.gallery a { flex: 0 0 42%; scroll-snap-align: start; }
+  }
+
+  .phone {
+    grid-area: phone; justify-self: center; position: relative; display: block; overflow: hidden;
+    width: min(100%, 300px); aspect-ratio: 9 / 16; border-radius: 1.75rem;
+    @apply border-[6px] border-panel bg-panel;
+    box-shadow: 0 0 0 1px rgb(var(--line)), 0 30px 60px -30px rgb(0 0 0 / .6);
+  }
+  .phone video { width: 100%; height: 100%; object-fit: cover; border-radius: 1.3rem; display: block; }
+  .phone-sound {
+    position: absolute; left: 50%; bottom: .9rem; transform: translateX(-50%);
+    @apply inline-flex items-center gap-1.5 whitespace-nowrap rounded-full px-3 py-1 text-xs font-medium text-white transition-opacity;
+    background: rgb(0 0 0 / .55); backdrop-filter: blur(6px); opacity: .85;
+  }
+  .phone-sound svg { width: 14px; height: 14px; }
+  .phone:hover .phone-sound, .phone:focus-visible .phone-sound { opacity: 1; }
+
+  .status { @apply inline-flex items-center gap-2 text-sm font-medium text-accent-ink; }
+  .status-dot { @apply h-2 w-2 rounded-full bg-accent; box-shadow: 0 0 0 4px rgb(var(--accent) / .2); }
+
+  .ticks { @apply space-y-2; }
+  .ticks li { @apply relative pl-6 text-[.975rem] leading-relaxed; }
+  .ticks li::before {
+    content: ""; position: absolute; left: .1rem; top: .5em; width: .7rem; height: .4rem;
+    border-left: 2px solid rgb(var(--accent-ink)); border-bottom: 2px solid rgb(var(--accent-ink));
+    transform: rotate(-45deg);
+  }
+
   /* Lightbox */
   .lb { @apply m-0 h-full max-h-none w-full max-w-none bg-transparent p-0; }
   .lb::backdrop { background: rgb(10 10 12 / .92); }

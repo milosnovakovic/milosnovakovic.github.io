@@ -1007,6 +1007,219 @@ a.work-shot:hover img {
   background: rgb(var(--accent)) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M8 5v14l11-7z' fill='%231c160a'/%3E%3C/svg%3E") center/24px no-repeat;
 }
 
+/* Side projects: jump chips, section eyebrows */
+
+.chip {
+  display: inline-flex;
+  align-items: center;
+  border-radius: 9999px;
+  border-width: 1px;
+  --tw-border-opacity: 1;
+  border-color: rgb(var(--line) / var(--tw-border-opacity, 1));
+  padding-left: 0.75rem;
+  padding-right: 0.75rem;
+  padding-top: 0.25rem;
+  padding-bottom: 0.25rem;
+  font-size: 0.875rem;
+  line-height: 1.25rem;
+  --tw-text-opacity: 1;
+  color: rgb(var(--muted) / var(--tw-text-opacity, 1));
+  transition-property: color, background-color, border-color, text-decoration-color, fill, stroke;
+  transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+  transition-duration: 150ms;
+}
+
+.chip:hover {
+  --tw-border-opacity: 1;
+  border-color: rgb(var(--muted) / var(--tw-border-opacity, 1));
+  --tw-text-opacity: 1;
+  color: rgb(var(--ink) / var(--tw-text-opacity, 1));
+}
+
+.eyebrow {
+  font-family: "IBM Plex Sans", system-ui, sans-serif;
+  font-size: 0.875rem;
+  line-height: 1.25rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  --tw-text-opacity: 1;
+  color: rgb(var(--muted) / var(--tw-text-opacity, 1));
+  letter-spacing: .12em;
+}
+
+/* Featured project: phone video, copy, screenshot strip */
+
+.feature {
+  display: grid;
+  gap: 1.75rem 3rem;
+  padding: 2.5rem 0 3rem;
+  grid-template-columns: minmax(0, 1fr);
+  grid-template-areas: "body" "phone" "shots";
+}
+
+.feature + .feature {
+  border-top-width: 1px;
+  --tw-border-opacity: 1;
+  border-color: rgb(var(--line) / var(--tw-border-opacity, 1));
+}
+
+@media (min-width: 768px) {
+  .feature {
+    grid-template-columns: clamp(220px, 26vw, 300px) minmax(0, 1fr);
+    grid-template-areas: "phone body" "shots shots";
+    align-items: center;
+  }
+
+  .feature:nth-of-type(even) {
+    grid-template-columns: minmax(0, 1fr) clamp(220px, 26vw, 300px);
+    grid-template-areas: "body phone" "shots shots";
+  }
+}
+
+.feature-body {
+  grid-area: body;
+  max-width: 40rem;
+}
+
+.feature-shots {
+  grid-area: shots;
+}
+
+@media (min-width: 768px) {
+  .feature-shots.gallery {
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 767px) {
+  .feature-shots.gallery {
+    display: flex;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    scrollbar-width: none;
+    margin-inline: -1.25rem;
+    padding-inline: 1.25rem;
+    scroll-padding-inline: 1.25rem;
+  }
+
+  .feature-shots.gallery::-webkit-scrollbar {
+    display: none;
+  }
+
+  .feature-shots.gallery a {
+    flex: 0 0 42%;
+    scroll-snap-align: start;
+  }
+}
+
+.phone {
+  grid-area: phone;
+  justify-self: center;
+  position: relative;
+  display: block;
+  overflow: hidden;
+  width: min(100%, 300px);
+  aspect-ratio: 9 / 16;
+  border-radius: 1.75rem;
+  border-width: 6px;
+  --tw-border-opacity: 1;
+  border-color: rgb(var(--panel) / var(--tw-border-opacity, 1));
+  --tw-bg-opacity: 1;
+  background-color: rgb(var(--panel) / var(--tw-bg-opacity, 1));
+  box-shadow: 0 0 0 1px rgb(var(--line)), 0 30px 60px -30px rgb(0 0 0 / .6);
+}
+
+.phone video {
+  width: 100%;
+  height: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
+  border-radius: 1.3rem;
+  display: block;
+}
+
+.phone-sound {
+  position: absolute;
+  left: 50%;
+  bottom: .9rem;
+  transform: translateX(-50%);
+  display: inline-flex;
+  align-items: center;
+  gap: 0.375rem;
+  white-space: nowrap;
+  border-radius: 9999px;
+  padding-left: 0.75rem;
+  padding-right: 0.75rem;
+  padding-top: 0.25rem;
+  padding-bottom: 0.25rem;
+  font-size: 0.75rem;
+  line-height: 1rem;
+  font-weight: 500;
+  --tw-text-opacity: 1;
+  color: rgb(255 255 255 / var(--tw-text-opacity, 1));
+  transition-property: opacity;
+  transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+  transition-duration: 150ms;
+  background: rgb(0 0 0 / .55);
+  -webkit-backdrop-filter: blur(6px);
+          backdrop-filter: blur(6px);
+  opacity: .85;
+}
+
+.phone-sound svg {
+  width: 14px;
+  height: 14px;
+}
+
+.phone:hover .phone-sound, .phone:focus-visible .phone-sound {
+  opacity: 1;
+}
+
+.status {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.875rem;
+  line-height: 1.25rem;
+  font-weight: 500;
+  --tw-text-opacity: 1;
+  color: rgb(var(--accent-ink) / var(--tw-text-opacity, 1));
+}
+
+.status-dot {
+  height: 0.5rem;
+  width: 0.5rem;
+  border-radius: 9999px;
+  --tw-bg-opacity: 1;
+  background-color: rgb(var(--accent) / var(--tw-bg-opacity, 1));
+  box-shadow: 0 0 0 4px rgb(var(--accent) / .2);
+}
+
+.ticks > :not([hidden]) ~ :not([hidden]) {
+  --tw-space-y-reverse: 0;
+  margin-top: calc(0.5rem * calc(1 - var(--tw-space-y-reverse)));
+  margin-bottom: calc(0.5rem * var(--tw-space-y-reverse));
+}
+
+.ticks li {
+  position: relative;
+  padding-left: 1.5rem;
+  font-size: .975rem;
+  line-height: 1.625;
+}
+
+.ticks li::before {
+  content: "";
+  position: absolute;
+  left: .1rem;
+  top: .5em;
+  width: .7rem;
+  height: .4rem;
+  border-left: 2px solid rgb(var(--accent-ink));
+  border-bottom: 2px solid rgb(var(--accent-ink));
+  transform: rotate(-45deg);
+}
+
 /* Lightbox */
 
 .lb {
@@ -1210,6 +1423,10 @@ a.work-shot:hover img {
   display: inline-block;
 }
 
+.inline {
+  display: inline;
+}
+
 .flex {
   display: flex;
 }
@@ -1329,6 +1546,10 @@ a.work-shot:hover img {
 
 .items-center {
   align-items: center;
+}
+
+.items-baseline {
+  align-items: baseline;
 }
 
 .justify-start {
@@ -1542,6 +1763,10 @@ a.work-shot:hover img {
   padding-bottom: 2rem;
 }
 
+.pb-10 {
+  padding-bottom: 2.5rem;
+}
+
 .pb-12 {
   padding-bottom: 3rem;
 }
@@ -1578,6 +1803,10 @@ a.work-shot:hover img {
   padding-top: 1rem;
 }
 
+.pt-6 {
+  padding-top: 1.5rem;
+}
+
 .text-center {
   text-align: center;
 }
@@ -1598,6 +1827,11 @@ a.work-shot:hover img {
 .text-3xl {
   font-size: 1.875rem;
   line-height: 2.25rem;
+}
+
+.text-4xl {
+  font-size: 2.25rem;
+  line-height: 2.5rem;
 }
 
 .text-\[\.975rem\] {
