@@ -6,6 +6,12 @@
       "runtimeExecutable": "D:/ProgramFiles/anaconda3/python.exe",
       "runtimeArgs": ["-m", "http.server", "8123", "--bind", "127.0.0.1"],
       "port": 8123
+    },
+    {
+      "name": "portfolio-mac",
+      "runtimeExecutable": "python3",
+      "runtimeArgs": ["-m", "http.server", "8124", "--bind", "127.0.0.1"],
+      "port": 8124
     }
   ]
 }

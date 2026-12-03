@@ -2227,3 +2227,53 @@ a.work-shot:hover img {
 .\[\&_svg\]\:w-6 svg {
   width: 1.5rem;
 }
+
+/* ---------- Phones and touch screens ----------
+   Plain CSS (no @apply) on purpose: this same block is pasted at the end of
+   css/tailwind.css, so it must work in both places. */
+
+/* Hero reel becomes a swipeable strip on touch screens; site.js adds .is-swipe
+   and drifts it slowly until the visitor takes over. */
+.reel.is-swipe { overflow-x: auto; overscroll-behavior-x: contain; scrollbar-width: none; }
+.reel.is-swipe::-webkit-scrollbar { display: none; }
+.reel.is-swipe .reel-track { animation: none; }
+
+/* Floating email button, phones only; site.js toggles .is-shown */
+.fab-email {
+  position: fixed; z-index: 40;
+  right: max(1rem, env(safe-area-inset-right));
+  bottom: max(1rem, env(safe-area-inset-bottom));
+  display: none; align-items: center; gap: .5rem;
+  padding: .7rem 1.1rem; border-radius: 999px; font-weight: 500; font-size: .95rem;
+  background: rgb(var(--accent)); color: rgb(var(--on-accent));
+  box-shadow: 0 10px 30px -8px rgb(0 0 0 / .55);
+  opacity: 0; transform: translateY(1rem); pointer-events: none;
+  transition: opacity .25s ease, transform .25s ease;
+}
+.fab-email svg { width: 1.1em; height: 1.1em; flex: none; }
+.fab-email.is-shown { opacity: 1; transform: none; pointer-events: auto; }
+@media (max-width: 767px) { .fab-email { display: inline-flex; } }
+
+@media (max-width: 639px) {
+  /* Tighter rhythm between sections */
+  main > section + section { padding-top: 4.5rem; }
+  #contact { padding-bottom: 4.5rem; }
+  #contact > div { padding-top: 2.5rem; }
+
+  /* Hero: shorter reel, buttons as one tidy block */
+  .reel { --h: 140px; margin-top: 2.75rem; }
+  .hero-actions { display: grid; grid-template-columns: 1fr 1fr; gap: .625rem; }
+  .hero-actions .btn { justify-content: center; padding-inline: .75rem; }
+  .hero-actions .btn-primary { grid-column: 1 / -1; }
+
+  /* Selected work: one column; phone shots sit beside their text */
+  .work-grid { grid-template-columns: minmax(0, 1fr); gap: 2.25rem; }
+  .work-tile.is-wide { grid-column: auto; }
+  .work-tile.is-wide .work-shot { height: auto; aspect-ratio: 16 / 10; }
+  .work-tile:not(.is-wide) {
+    display: grid; grid-template-columns: 40% minmax(0, 1fr); gap: 1rem; align-items: start;
+  }
+  .work-tile:not(.is-wide) .work-shot { height: auto; aspect-ratio: 9 / 16; }
+  .work-tile:not(.is-wide) h3 { font-size: 1.15rem; line-height: 1.25; }
+  .work-tile:not(.is-wide) p.mt-2 { font-size: .925rem; line-height: 1.5; }
+}
